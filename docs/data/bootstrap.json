@@ -1,0 +1,1393 @@
+{
+  "static_snapshot": true,
+  "generated_at": "2026-12-21T20:34:00+00:00",
+  "regions": [
+    {
+      "code": "IN",
+      "name": "India",
+      "currency": "INR",
+      "symbol": "₹"
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "currency": "USD",
+      "symbol": "$"
+    },
+    {
+      "code": "UK",
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "symbol": "£"
+    },
+    {
+      "code": "EU",
+      "name": "Europe",
+      "currency": "EUR",
+      "symbol": "€"
+    }
+  ],
+  "categories": [
+    "cpu",
+    "gpu",
+    "motherboard",
+    "ram",
+    "storage",
+    "psu",
+    "case",
+    "cooler",
+    "monitor",
+    "keyboard",
+    "mouse",
+    "headset",
+    "laptop"
+  ],
+  "desktop_categories": [
+    "cpu",
+    "gpu",
+    "motherboard",
+    "ram",
+    "storage",
+    "psu",
+    "case",
+    "cooler",
+    "monitor",
+    "keyboard",
+    "mouse",
+    "headset"
+  ],
+  "use_cases": [
+    {
+      "id": "1080p_esports",
+      "label": "1080p Esports & High FPS",
+      "resolution": "1080p"
+    },
+    {
+      "id": "1440p_gaming",
+      "label": "1440p AAA Gaming",
+      "resolution": "1440p"
+    },
+    {
+      "id": "4k_gaming",
+      "label": "4K Ultra & Ray Tracing",
+      "resolution": "4K"
+    },
+    {
+      "id": "ai_llm",
+      "label": "Local AI / LLM / CUDA",
+      "resolution": "4K"
+    },
+    {
+      "id": "video_3d",
+      "label": "Video Editing & 3D Render",
+      "resolution": "1440p"
+    },
+    {
+      "id": "silent_workstation",
+      "label": "Quiet Workstation",
+      "resolution": "1440p"
+    },
+    {
+      "id": "sff_itx",
+      "label": "Compact SFF / Mini-ITX",
+      "resolution": "1440p"
+    },
+    {
+      "id": "budget_entry",
+      "label": "Max-Value Starter PC",
+      "resolution": "1080p"
+    }
+  ],
+  "stores": [
+    {
+      "id": "amazon_de",
+      "name": "Amazon EU",
+      "region": "EU",
+      "currency": "EUR",
+      "platform": "manual",
+      "base_url": "https://www.amazon.de",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"VAT Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 0,
+        "tax_note": "VAT Inclusive"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "caseking_de",
+      "name": "Caseking",
+      "region": "EU",
+      "currency": "EUR",
+      "platform": "manual",
+      "base_url": "https://www.caseking.de",
+      "config_json": "{\"shipping_fee\": 6.99, \"tax_note\": \"VAT Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 6.99,
+        "tax_note": "VAT Inclusive"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "mindfactory_de",
+      "name": "Mindfactory",
+      "region": "EU",
+      "currency": "EUR",
+      "platform": "manual",
+      "base_url": "https://www.mindfactory.de",
+      "config_json": "{\"shipping_fee\": 8.99, \"tax_note\": \"VAT Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 8.99,
+        "tax_note": "VAT Inclusive"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "amazon_in",
+      "name": "Amazon India",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "manual",
+      "base_url": "https://www.amazon.in",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"GST Inclusive (URL Import Supported)\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 0,
+        "tax_note": "GST Inclusive (URL Import Supported)"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "computech",
+      "name": "Computech Store",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "html_jsonld",
+      "base_url": "https://computechstore.in",
+      "config_json": "{\"category_urls\": [[\"https://computechstore.in/product-category/processor/\", \"cpu\"], [\"https://computechstore.in/product-category/graphics-card/\", \"gpu\"], [\"https://computechstore.in/product-category/motherboard/\", \"motherboard\"]], \"shipping_fee\": 0, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:16:21+00:00",
+      "last_status": "ok",
+      "last_count": 179,
+      "last_error": "",
+      "config": {
+        "category_urls": [
+          [
+            "https://computechstore.in/product-category/processor/",
+            "cpu"
+          ],
+          [
+            "https://computechstore.in/product-category/graphics-card/",
+            "gpu"
+          ],
+          [
+            "https://computechstore.in/product-category/motherboard/",
+            "motherboard"
+          ]
+        ],
+        "shipping_fee": 0,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:16:21+00:00"
+    },
+    {
+      "id": "ezpz",
+      "name": "EZPZ Solutions",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "woocommerce",
+      "base_url": "https://ezpzsolutions.in",
+      "config_json": "{\"max_pages\": 2, \"shipping_fee\": 299, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:17:06+00:00",
+      "last_status": "ok",
+      "last_count": 179,
+      "last_error": "",
+      "config": {
+        "max_pages": 2,
+        "shipping_fee": 299,
+        "free_shipping_above": 15000,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:17:06+00:00"
+    },
+    {
+      "id": "elitehubs",
+      "name": "EliteHubs",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "shopify",
+      "base_url": "https://elitehubs.com",
+      "config_json": "{\"collections\": {\"processor\": \"cpu\", \"graphic-card\": \"gpu\", \"motherboard\": \"motherboard\", \"ram\": \"ram\", \"ssd\": \"storage\", \"power-supply-unit\": \"psu\", \"pc-cabinet\": \"case\", \"cpu-cooler\": \"cooler\", \"monitor\": \"monitor\", \"keyboards\": \"keyboard\", \"mouse\": \"mouse\", \"headphones\": \"headset\"}, \"shipping_fee\": 0, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:34:00+00:00",
+      "last_status": "ok",
+      "last_count": 347,
+      "last_error": "https://elitehubs.com/collections/processor/products.json?limit=100&page=1: HTTP Error 429: Too Many Requests; https://elitehubs.com/collections/graphic-card/products.json?limit=100&page=1: HTTP Error 429: Too Many Requests",
+      "config": {
+        "collections": {
+          "processor": "cpu",
+          "graphic-card": "gpu",
+          "motherboard": "motherboard",
+          "ram": "ram",
+          "ssd": "storage",
+          "power-supply-unit": "psu",
+          "pc-cabinet": "case",
+          "cpu-cooler": "cooler",
+          "monitor": "monitor",
+          "keyboards": "keyboard",
+          "mouse": "mouse",
+          "headphones": "headset"
+        },
+        "shipping_fee": 0,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:34:00+00:00"
+    },
+    {
+      "id": "mdcomputers",
+      "name": "MDComputers",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "html_jsonld",
+      "base_url": "https://mdcomputers.in",
+      "config_json": "{\"category_urls\": [[\"https://mdcomputers.in/processor\", \"cpu\"], [\"https://mdcomputers.in/graphics-card\", \"gpu\"], [\"https://mdcomputers.in/motherboard\", \"motherboard\"], [\"https://mdcomputers.in/memory\", \"ram\"], [\"https://mdcomputers.in/storage\", \"storage\"], [\"https://mdcomputers.in/smps\", \"psu\"], [\"https://mdcomputers.in/cabinet\", \"case\"]], \"shipping_fee\": 200, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:16:21+00:00",
+      "last_status": "ok",
+      "last_count": 197,
+      "last_error": "",
+      "config": {
+        "category_urls": [
+          [
+            "https://mdcomputers.in/processor",
+            "cpu"
+          ],
+          [
+            "https://mdcomputers.in/graphics-card",
+            "gpu"
+          ],
+          [
+            "https://mdcomputers.in/motherboard",
+            "motherboard"
+          ],
+          [
+            "https://mdcomputers.in/memory",
+            "ram"
+          ],
+          [
+            "https://mdcomputers.in/storage",
+            "storage"
+          ],
+          [
+            "https://mdcomputers.in/smps",
+            "psu"
+          ],
+          [
+            "https://mdcomputers.in/cabinet",
+            "case"
+          ]
+        ],
+        "shipping_fee": 200,
+        "free_shipping_above": 15000,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:16:21+00:00"
+    },
+    {
+      "id": "primeabgb",
+      "name": "PrimeABGB",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "woocommerce",
+      "base_url": "https://www.primeabgb.com",
+      "config_json": "{\"max_pages\": 3, \"shipping_fee\": 350, \"free_shipping_above\": 25000, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:16:23+00:00",
+      "last_status": "ok",
+      "last_count": 213,
+      "last_error": "",
+      "config": {
+        "max_pages": 3,
+        "shipping_fee": 350,
+        "free_shipping_above": 25000,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:16:23+00:00"
+    },
+    {
+      "id": "sclgaming",
+      "name": "SCL Gaming",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "woocommerce",
+      "base_url": "https://sclgaming.in",
+      "config_json": "{\"max_pages\": 2, \"shipping_fee\": 250, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:16:47+00:00",
+      "last_status": "blocked_or_offline",
+      "last_count": 0,
+      "last_error": "HTTP Error 403: Forbidden",
+      "config": {
+        "max_pages": 2,
+        "shipping_fee": 250,
+        "free_shipping_above": 20000,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:16:47+00:00"
+    },
+    {
+      "id": "variety",
+      "name": "Variety Infotech",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "woocommerce",
+      "base_url": "https://varietyinfotech.com",
+      "config_json": "{\"max_pages\": 3, \"shipping_fee\": 300, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:16:49+00:00",
+      "last_status": "ok",
+      "last_count": 317,
+      "last_error": "",
+      "config": {
+        "max_pages": 3,
+        "shipping_fee": 300,
+        "free_shipping_above": 20000,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:16:49+00:00"
+    },
+    {
+      "id": "vedant",
+      "name": "Vedant Computers",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "html_jsonld",
+      "base_url": "https://www.vedantcomputers.com",
+      "config_json": "{\"category_urls\": [[\"https://www.vedantcomputers.com/pc-components/processor\", \"cpu\"], [\"https://www.vedantcomputers.com/pc-components/graphics-cards\", \"gpu\"], [\"https://www.vedantcomputers.com/pc-components/motherboard\", \"motherboard\"], [\"https://www.vedantcomputers.com/pc-components/memory\", \"ram\"], [\"https://www.vedantcomputers.com/pc-components/power-supply\", \"psu\"], [\"https://www.vedantcomputers.com/pc-components/cabinet\", \"case\"]], \"shipping_fee\": 199, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:16:47+00:00",
+      "last_status": "ok",
+      "last_count": 207,
+      "last_error": "",
+      "config": {
+        "category_urls": [
+          [
+            "https://www.vedantcomputers.com/pc-components/processor",
+            "cpu"
+          ],
+          [
+            "https://www.vedantcomputers.com/pc-components/graphics-cards",
+            "gpu"
+          ],
+          [
+            "https://www.vedantcomputers.com/pc-components/motherboard",
+            "motherboard"
+          ],
+          [
+            "https://www.vedantcomputers.com/pc-components/memory",
+            "ram"
+          ],
+          [
+            "https://www.vedantcomputers.com/pc-components/power-supply",
+            "psu"
+          ],
+          [
+            "https://www.vedantcomputers.com/pc-components/cabinet",
+            "case"
+          ]
+        ],
+        "shipping_fee": 199,
+        "free_shipping_above": 20000,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:16:47+00:00"
+    },
+    {
+      "id": "vishal",
+      "name": "Vishal Peripherals",
+      "region": "IN",
+      "currency": "INR",
+      "platform": "shopify",
+      "base_url": "https://vishalperipherals.com",
+      "config_json": "{\"use_all_products\": true, \"max_pages\": 3, \"shipping_fee\": 250, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": "2026-12-21T20:16:54+00:00",
+      "last_status": "ok",
+      "last_count": 231,
+      "last_error": "",
+      "config": {
+        "use_all_products": true,
+        "max_pages": 3,
+        "shipping_fee": 250,
+        "free_shipping_above": 15000,
+        "tax_note": "GST Inclusive"
+      },
+      "last_synced": "2026-12-21T20:16:54+00:00"
+    },
+    {
+      "id": "amazon_uk",
+      "name": "Amazon UK",
+      "region": "UK",
+      "currency": "GBP",
+      "platform": "manual",
+      "base_url": "https://www.amazon.co.uk",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"VAT Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 0,
+        "tax_note": "VAT Inclusive"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "overclockers_uk",
+      "name": "Overclockers UK",
+      "region": "UK",
+      "currency": "GBP",
+      "platform": "manual",
+      "base_url": "https://www.overclockers.co.uk",
+      "config_json": "{\"shipping_fee\": 8.99, \"tax_note\": \"VAT Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 8.99,
+        "tax_note": "VAT Inclusive"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "scan_uk",
+      "name": "Scan UK",
+      "region": "UK",
+      "currency": "GBP",
+      "platform": "manual",
+      "base_url": "https://www.scan.co.uk",
+      "config_json": "{\"shipping_fee\": 7.99, \"tax_note\": \"VAT Inclusive\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 7.99,
+        "tax_note": "VAT Inclusive"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "amazon_us",
+      "name": "Amazon US",
+      "region": "US",
+      "currency": "USD",
+      "platform": "manual",
+      "base_url": "https://www.amazon.com",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 0,
+        "tax_note": "Pre-tax"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "bhphoto",
+      "name": "B&H Photo",
+      "region": "US",
+      "currency": "USD",
+      "platform": "manual",
+      "base_url": "https://www.bhphotovideo.com",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 0,
+        "tax_note": "Pre-tax"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "bestbuy",
+      "name": "Best Buy",
+      "region": "US",
+      "currency": "USD",
+      "platform": "manual",
+      "base_url": "https://www.bestbuy.com",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 0,
+        "tax_note": "Pre-tax"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "docyx_us",
+      "name": "Global PCPartPicker Dataset",
+      "region": "US",
+      "currency": "USD",
+      "platform": "dataset",
+      "base_url": "https://raw.githubusercontent.com/docyx/pc-part-dataset/main/data/json",
+      "config_json": "{\"per_category_limit\": 220, \"tax_note\": \"GitHub live dataset\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "per_category_limit": 220,
+        "tax_note": "GitHub live dataset"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "microcenter",
+      "name": "Micro Center",
+      "region": "US",
+      "currency": "USD",
+      "platform": "manual",
+      "base_url": "https://www.microcenter.com",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"In-store / Pre-tax\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 0,
+        "tax_note": "In-store / Pre-tax"
+      },
+      "last_synced": null
+    },
+    {
+      "id": "newegg",
+      "name": "Newegg",
+      "region": "US",
+      "currency": "USD",
+      "platform": "manual",
+      "base_url": "https://www.newegg.com",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\"}",
+      "enabled": true,
+      "last_sync_at": null,
+      "last_status": "ready",
+      "last_count": 0,
+      "last_error": "",
+      "config": {
+        "shipping_fee": 0,
+        "tax_note": "Pre-tax"
+      },
+      "last_synced": null
+    }
+  ],
+  "scrapers": [
+    {
+      "store_id": "computech",
+      "retailer_name": "Computech Store",
+      "base_url": "https://computechstore.in",
+      "region": "IN",
+      "currency": "INR",
+      "enabled": true,
+      "is_template": false,
+      "supported_categories": [
+        "cpu",
+        "gpu",
+        "motherboard",
+        "ram",
+        "storage",
+        "psu",
+        "case",
+        "cooler",
+        "monitor"
+      ],
+      "rate_limit_rps": 1.0,
+      "class_name": "ComputechScraper",
+      "module": "backend.scrapers.computech",
+      "last_synced": "2026-12-21T20:16:21+00:00",
+      "last_status": "ok",
+      "last_count": 179,
+      "last_error": ""
+    },
+    {
+      "store_id": "ezpz",
+      "retailer_name": "EZPZ Solutions",
+      "base_url": "https://ezpzsolutions.in",
+      "region": "IN",
+      "currency": "INR",
+      "enabled": true,
+      "is_template": false,
+      "supported_categories": [
+        "cpu",
+        "gpu",
+        "motherboard",
+        "ram",
+        "storage",
+        "psu",
+        "case",
+        "cooler",
+        "monitor"
+      ],
+      "rate_limit_rps": 1.0,
+      "class_name": "EzpzScraper",
+      "module": "backend.scrapers.ezpz",
+      "last_synced": "2026-12-21T20:17:06+00:00",
+      "last_status": "ok",
+      "last_count": 179,
+      "last_error": ""
+    },
+    {
+      "store_id": "mdcomputers",
+      "retailer_name": "MDComputers",
+      "base_url": "https://mdcomputers.in",
+      "region": "IN",
+      "currency": "INR",
+      "enabled": true,
+      "is_template": false,
+      "supported_categories": [
+        "cpu",
+        "gpu",
+        "motherboard",
+        "ram",
+        "storage",
+        "psu",
+        "case",
+        "cooler",
+        "monitor"
+      ],
+      "rate_limit_rps": 1.0,
+      "class_name": "MDComputersScraper",
+      "module": "backend.scrapers.mdcomputers",
+      "last_synced": "2026-12-21T20:16:21+00:00",
+      "last_status": "ok",
+      "last_count": 197,
+      "last_error": ""
+    },
+    {
+      "store_id": "primeabgb",
+      "retailer_name": "PrimeABGB",
+      "base_url": "https://www.primeabgb.com",
+      "region": "IN",
+      "currency": "INR",
+      "enabled": true,
+      "is_template": false,
+      "supported_categories": [
+        "cpu",
+        "gpu",
+        "motherboard",
+        "ram",
+        "storage",
+        "psu",
+        "case",
+        "cooler",
+        "monitor"
+      ],
+      "rate_limit_rps": 1.0,
+      "class_name": "PrimeABGBScraper",
+      "module": "backend.scrapers.primeabgb",
+      "last_synced": "2026-12-21T20:16:23+00:00",
+      "last_status": "ok",
+      "last_count": 213,
+      "last_error": ""
+    },
+    {
+      "store_id": "variety",
+      "retailer_name": "Variety Infotech",
+      "base_url": "https://varietyinfotech.in",
+      "region": "IN",
+      "currency": "INR",
+      "enabled": true,
+      "is_template": false,
+      "supported_categories": [
+        "cpu",
+        "gpu",
+        "motherboard",
+        "ram",
+        "storage",
+        "psu",
+        "case",
+        "cooler",
+        "monitor"
+      ],
+      "rate_limit_rps": 1.0,
+      "class_name": "VarietyInfotechScraper",
+      "module": "backend.scrapers.variety",
+      "last_synced": "2026-12-21T20:16:49+00:00",
+      "last_status": "ok",
+      "last_count": 317,
+      "last_error": ""
+    },
+    {
+      "store_id": "vedant",
+      "retailer_name": "Vedant Computers",
+      "base_url": "https://www.vedantcomputers.com",
+      "region": "IN",
+      "currency": "INR",
+      "enabled": true,
+      "is_template": false,
+      "supported_categories": [
+        "cpu",
+        "gpu",
+        "motherboard",
+        "ram",
+        "storage",
+        "psu",
+        "case",
+        "cooler",
+        "monitor"
+      ],
+      "rate_limit_rps": 1.0,
+      "class_name": "VedantScraper",
+      "module": "backend.scrapers.vedant",
+      "last_synced": "2026-12-21T20:16:47+00:00",
+      "last_status": "ok",
+      "last_count": 207,
+      "last_error": ""
+    }
+  ],
+  "fx_rates": [
+    {
+      "currency": "EUR",
+      "rate_per_usd": 0.9361,
+      "updated_at": "2026-12-21T20:16:12+00:00"
+    },
+    {
+      "currency": "GBP",
+      "rate_per_usd": 0.7823,
+      "updated_at": "2026-12-21T20:16:12+00:00"
+    },
+    {
+      "currency": "INR",
+      "rate_per_usd": 92.5851,
+      "updated_at": "2026-12-21T20:16:12+00:00"
+    },
+    {
+      "currency": "USD",
+      "rate_per_usd": 1.0,
+      "updated_at": "2026-12-21T20:16:12+00:00"
+    }
+  ],
+  "settings": {
+    "region": "IN",
+    "currency": "INR",
+    "theme": "dark",
+    "used_mode": false,
+    "last_synced": "2026-12-21T20:34:00+00:00"
+  },
+  "builds": [],
+  "presets": {
+    "available": true,
+    "message": "",
+    "missing_categories": [],
+    "region": "IN",
+    "currency": "INR",
+    "presets": [
+      {
+        "id": "preset-esports-1080p",
+        "name": "1080p Esports Value",
+        "description": "Best-value live rig for high-FPS 1080p competitive play",
+        "use_case": "1080p_esports",
+        "region": "IN",
+        "currency": "INR",
+        "budget_native": 85000.0,
+        "total_price": 84835.0,
+        "parts": {
+          "cpu": {
+            "part_id": "cpu-amd-7950x",
+            "store_id": "elitehubs",
+            "locked": false
+          },
+          "gpu": {
+            "part_id": "gpu-powercolor-reaper-rx-9050-8gb-gddr6",
+            "store_id": "vishal",
+            "locked": false
+          },
+          "motherboard": {
+            "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+            "store_id": "mdcomputers",
+            "locked": false
+          },
+          "ram": {
+            "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+            "store_id": "primeabgb",
+            "locked": false
+          },
+          "storage": {
+            "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
+            "store_id": "mdcomputers",
+            "locked": false
+          },
+          "case": {
+            "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+            "store_id": "ezpz",
+            "locked": false
+          },
+          "cooler": {
+            "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+            "store_id": "vedant",
+            "locked": false
+          },
+          "psu": {
+            "part_id": "psu-ant-value-eco500-power-supply-eco-500",
+            "store_id": "variety",
+            "locked": false
+          }
+        },
+        "summary": {
+          "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+          "gpu": "PowerColor Reaper RX 9050 8GB GDDR6 Graphics Card",
+          "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+          "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
+        },
+        "avg_fps": {
+          "1080p": 138.6,
+          "1440p": 99.6,
+          "4K": 57.7,
+          "active": 138.6
+        },
+        "resolution": "1080p",
+        "tier_rating": "Strong 1080p High-FPS",
+        "error_count": 0,
+        "dynamic": true
+      },
+      {
+        "id": "preset-gaming-1440p",
+        "name": "1440p Sweet-Spot Gaming",
+        "description": "Balanced live-priced 1440p AAA & competitive build",
+        "use_case": "1440p_gaming",
+        "region": "IN",
+        "currency": "INR",
+        "budget_native": 145000.0,
+        "total_price": 143206.0,
+        "parts": {
+          "cpu": {
+            "part_id": "cpu-amd-7950x",
+            "store_id": "elitehubs",
+            "locked": false
+          },
+          "gpu": {
+            "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+            "store_id": "computech",
+            "locked": false
+          },
+          "motherboard": {
+            "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+            "store_id": "mdcomputers",
+            "locked": false
+          },
+          "ram": {
+            "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+            "store_id": "primeabgb",
+            "locked": false
+          },
+          "storage": {
+            "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+            "store_id": "vedant",
+            "locked": false
+          },
+          "case": {
+            "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+            "store_id": "ezpz",
+            "locked": false
+          },
+          "cooler": {
+            "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+            "store_id": "vedant",
+            "locked": false
+          },
+          "psu": {
+            "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+            "store_id": "ezpz",
+            "locked": false
+          }
+        },
+        "summary": {
+          "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+          "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
+          "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+          "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+        },
+        "avg_fps": {
+          "1080p": 232.3,
+          "1440p": 171.8,
+          "4K": 98.9,
+          "active": 171.8
+        },
+        "resolution": "1440p",
+        "tier_rating": "High-End 1440p / 4K",
+        "error_count": 0,
+        "dynamic": true
+      },
+      {
+        "id": "preset-creator-work",
+        "name": "Creator & 3D Workstation",
+        "description": "Multi-core CPU + GPU workstation from live listings",
+        "use_case": "video_3d",
+        "region": "IN",
+        "currency": "INR",
+        "budget_native": 175000.0,
+        "total_price": 174189.0,
+        "parts": {
+          "cpu": {
+            "part_id": "cpu-amd-9950x3d",
+            "store_id": "variety",
+            "locked": false
+          },
+          "gpu": {
+            "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+            "store_id": "computech",
+            "locked": false
+          },
+          "motherboard": {
+            "part_id": "motherboard-gigabyte-x870-x-wifi7-ddr5-amd-motherboard",
+            "store_id": "elitehubs",
+            "locked": false
+          },
+          "ram": {
+            "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+            "store_id": "primeabgb",
+            "locked": false
+          },
+          "storage": {
+            "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+            "store_id": "elitehubs",
+            "locked": false
+          },
+          "case": {
+            "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+            "store_id": "ezpz",
+            "locked": false
+          },
+          "cooler": {
+            "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+            "store_id": "vedant",
+            "locked": false
+          },
+          "psu": {
+            "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+            "store_id": "ezpz",
+            "locked": false
+          }
+        },
+        "summary": {
+          "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+          "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+          "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+          "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+        },
+        "avg_fps": {
+          "1080p": 162.8,
+          "1440p": 116.7,
+          "4K": 67.7,
+          "active": 116.7
+        },
+        "resolution": "1440p",
+        "tier_rating": "Strong 1080p High-FPS",
+        "error_count": 0,
+        "dynamic": true
+      },
+      {
+        "id": "preset-4k-ai-flagship",
+        "name": "4K Ultra & Local AI",
+        "description": "High-VRAM enthusiast rig built from live flagship stock",
+        "use_case": "4k_gaming",
+        "region": "IN",
+        "currency": "INR",
+        "budget_native": 270000.0,
+        "total_price": 263053.0,
+        "parts": {
+          "cpu": {
+            "part_id": "cpu-amd-9950x3d",
+            "store_id": "variety",
+            "locked": false
+          },
+          "gpu": {
+            "part_id": "gpu-asrock-amd-radeon-rx-7900-xtx-24gb",
+            "store_id": "vedant",
+            "locked": false
+          },
+          "motherboard": {
+            "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+            "store_id": "mdcomputers",
+            "locked": false
+          },
+          "ram": {
+            "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+            "store_id": "primeabgb",
+            "locked": false
+          },
+          "storage": {
+            "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+            "store_id": "vedant",
+            "locked": false
+          },
+          "case": {
+            "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+            "store_id": "ezpz",
+            "locked": false
+          },
+          "cooler": {
+            "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+            "store_id": "vedant",
+            "locked": false
+          },
+          "psu": {
+            "part_id": "psu-cooler-master-mwe-gold-v2-1050w-atx",
+            "store_id": "ezpz",
+            "locked": false
+          }
+        },
+        "summary": {
+          "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+          "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
+          "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+          "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+        },
+        "avg_fps": {
+          "1080p": 271.6,
+          "1440p": 211.1,
+          "4K": 121.3,
+          "active": 121.3
+        },
+        "resolution": "4K",
+        "tier_rating": "High-End 1440p / 4K",
+        "error_count": 0,
+        "dynamic": true
+      }
+    ]
+  },
+  "category_counts": {
+    "cpu": 114,
+    "gpu": 105,
+    "motherboard": 185,
+    "ram": 95,
+    "storage": 153,
+    "psu": 124,
+    "case": 172,
+    "cooler": 90,
+    "monitor": 185,
+    "keyboard": 15,
+    "mouse": 7,
+    "headset": 3,
+    "laptop": 48
+  },
+  "total_parts": 1296,
+  "alerts": [],
+  "last_synced": "2026-12-21T20:34:00+00:00",
+  "sync_status": {
+    "running": false,
+    "started_at": "2026-12-21T20:16:12+00:00",
+    "finished_at": "2026-12-21T20:34:00+00:00",
+    "last_synced": "2026-12-21T20:34:00+00:00",
+    "total_stores": 9,
+    "completed_stores": 9,
+    "imported_offers": 1870,
+    "matched_existing": 574,
+    "new_parts": 1296,
+    "skipped_listings": 15,
+    "results": {
+      "computech": {
+        "status": "ok",
+        "imported": 179,
+        "matched_existing": 38,
+        "new_parts": 141,
+        "skipped": 1,
+        "error": "",
+        "name": "Computech Store",
+        "mode": "plugin",
+        "last_synced": "2026-12-21T20:16:21+00:00"
+      },
+      "ezpz": {
+        "status": "ok",
+        "imported": 179,
+        "matched_existing": 67,
+        "new_parts": 112,
+        "skipped": 1,
+        "error": "",
+        "name": "EZPZ Solutions",
+        "mode": "plugin",
+        "last_synced": "2026-12-21T20:17:06+00:00"
+      },
+      "mdcomputers": {
+        "status": "ok",
+        "imported": 197,
+        "matched_existing": 13,
+        "new_parts": 184,
+        "skipped": 7,
+        "error": "",
+        "name": "MDComputers",
+        "mode": "plugin",
+        "last_synced": "2026-12-21T20:16:21+00:00"
+      },
+      "primeabgb": {
+        "status": "ok",
+        "imported": 213,
+        "matched_existing": 70,
+        "new_parts": 143,
+        "skipped": 0,
+        "error": "",
+        "name": "PrimeABGB",
+        "mode": "plugin",
+        "last_synced": "2026-12-21T20:16:23+00:00"
+      },
+      "variety": {
+        "status": "ok",
+        "imported": 317,
+        "matched_existing": 154,
+        "new_parts": 163,
+        "skipped": 6,
+        "error": "",
+        "name": "Variety Infotech",
+        "mode": "plugin",
+        "last_synced": "2026-12-21T20:16:49+00:00"
+      },
+      "vedant": {
+        "status": "ok",
+        "imported": 207,
+        "matched_existing": 74,
+        "new_parts": 133,
+        "skipped": 0,
+        "error": "",
+        "name": "Vedant Computers",
+        "mode": "plugin",
+        "last_synced": "2026-12-21T20:16:47+00:00"
+      },
+      "elitehubs": {
+        "status": "ok",
+        "imported": 347,
+        "new_parts": 234,
+        "matched_existing": 113,
+        "error": "https://elitehubs.com/collections/processor/products.json?limit=100&page=1: HTTP Error 429: Too Many Requests; https://elitehubs.com/collections/graphic-card/products.json?limit=100&page=1: HTTP Error 429: Too Many Requests",
+        "name": "EliteHubs",
+        "mode": "adapter",
+        "last_synced": "2026-12-21T20:34:00+00:00"
+      },
+      "sclgaming": {
+        "status": "blocked_or_offline",
+        "imported": 0,
+        "new_parts": 0,
+        "matched_existing": 0,
+        "error": "HTTP Error 403: Forbidden",
+        "name": "SCL Gaming",
+        "mode": "adapter",
+        "last_synced": "2026-12-21T20:16:47+00:00"
+      },
+      "vishal": {
+        "status": "ok",
+        "imported": 231,
+        "new_parts": 186,
+        "matched_existing": 45,
+        "error": "",
+        "name": "Vishal Peripherals",
+        "mode": "adapter",
+        "last_synced": "2026-12-21T20:16:54+00:00"
+      }
+    },
+    "background_sync": {
+      "enabled": false,
+      "interval_seconds": 3600,
+      "region": null,
+      "plugins_only": false,
+      "next_run_at": null
+    },
+    "registered_scrapers": [
+      {
+        "store_id": "computech",
+        "retailer_name": "Computech Store",
+        "base_url": "https://computechstore.in",
+        "region": "IN",
+        "currency": "INR",
+        "enabled": true,
+        "is_template": false,
+        "supported_categories": [
+          "cpu",
+          "gpu",
+          "motherboard",
+          "ram",
+          "storage",
+          "psu",
+          "case",
+          "cooler",
+          "monitor"
+        ],
+        "rate_limit_rps": 1.0,
+        "class_name": "ComputechScraper",
+        "module": "backend.scrapers.computech",
+        "last_synced": "2026-12-21T20:16:21+00:00",
+        "last_status": "ok",
+        "last_count": 179,
+        "last_error": ""
+      },
+      {
+        "store_id": "ezpz",
+        "retailer_name": "EZPZ Solutions",
+        "base_url": "https://ezpzsolutions.in",
+        "region": "IN",
+        "currency": "INR",
+        "enabled": true,
+        "is_template": false,
+        "supported_categories": [
+          "cpu",
+          "gpu",
+          "motherboard",
+          "ram",
+          "storage",
+          "psu",
+          "case",
+          "cooler",
+          "monitor"
+        ],
+        "rate_limit_rps": 1.0,
+        "class_name": "EzpzScraper",
+        "module": "backend.scrapers.ezpz",
+        "last_synced": "2026-12-21T20:17:06+00:00",
+        "last_status": "ok",
+        "last_count": 179,
+        "last_error": ""
+      },
+      {
+        "store_id": "mdcomputers",
+        "retailer_name": "MDComputers",
+        "base_url": "https://mdcomputers.in",
+        "region": "IN",
+        "currency": "INR",
+        "enabled": true,
+        "is_template": false,
+        "supported_categories": [
+          "cpu",
+          "gpu",
+          "motherboard",
+          "ram",
+          "storage",
+          "psu",
+          "case",
+          "cooler",
+          "monitor"
+        ],
+        "rate_limit_rps": 1.0,
+        "class_name": "MDComputersScraper",
+        "module": "backend.scrapers.mdcomputers",
+        "last_synced": "2026-12-21T20:16:21+00:00",
+        "last_status": "ok",
+        "last_count": 197,
+        "last_error": ""
+      },
+      {
+        "store_id": "primeabgb",
+        "retailer_name": "PrimeABGB",
+        "base_url": "https://www.primeabgb.com",
+        "region": "IN",
+        "currency": "INR",
+        "enabled": true,
+        "is_template": false,
+        "supported_categories": [
+          "cpu",
+          "gpu",
+          "motherboard",
+          "ram",
+          "storage",
+          "psu",
+          "case",
+          "cooler",
+          "monitor"
+        ],
+        "rate_limit_rps": 1.0,
+        "class_name": "PrimeABGBScraper",
+        "module": "backend.scrapers.primeabgb",
+        "last_synced": "2026-12-21T20:16:23+00:00",
+        "last_status": "ok",
+        "last_count": 213,
+        "last_error": ""
+      },
+      {
+        "store_id": "variety",
+        "retailer_name": "Variety Infotech",
+        "base_url": "https://varietyinfotech.in",
+        "region": "IN",
+        "currency": "INR",
+        "enabled": true,
+        "is_template": false,
+        "supported_categories": [
+          "cpu",
+          "gpu",
+          "motherboard",
+          "ram",
+          "storage",
+          "psu",
+          "case",
+          "cooler",
+          "monitor"
+        ],
+        "rate_limit_rps": 1.0,
+        "class_name": "VarietyInfotechScraper",
+        "module": "backend.scrapers.variety",
+        "last_synced": "2026-12-21T20:16:49+00:00",
+        "last_status": "ok",
+        "last_count": 317,
+        "last_error": ""
+      },
+      {
+        "store_id": "vedant",
+        "retailer_name": "Vedant Computers",
+        "base_url": "https://www.vedantcomputers.com",
+        "region": "IN",
+        "currency": "INR",
+        "enabled": true,
+        "is_template": false,
+        "supported_categories": [
+          "cpu",
+          "gpu",
+          "motherboard",
+          "ram",
+          "storage",
+          "psu",
+          "case",
+          "cooler",
+          "monitor"
+        ],
+        "rate_limit_rps": 1.0,
+        "class_name": "VedantScraper",
+        "module": "backend.scrapers.vedant",
+        "last_synced": "2026-12-21T20:16:47+00:00",
+        "last_status": "ok",
+        "last_count": 207,
+        "last_error": ""
+      }
+    ],
+    "discovery_errors": {}
+  }
+}

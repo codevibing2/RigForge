@@ -1,0 +1,1409 @@
+{
+  "available": true,
+  "message": "",
+  "missing_categories": [],
+  "region": "IN",
+  "currency": "INR",
+  "presets": [
+    {
+      "id": "preset-esports-1080p",
+      "name": "1080p Esports Value",
+      "description": "Best-value live rig for high-FPS 1080p competitive play",
+      "use_case": "1080p_esports",
+      "region": "IN",
+      "currency": "INR",
+      "budget_native": 85000.0,
+      "total_price": 84835.0,
+      "parts": {
+        "cpu": {
+          "part_id": "cpu-amd-7950x",
+          "store_id": "elitehubs",
+          "locked": false
+        },
+        "gpu": {
+          "part_id": "gpu-powercolor-reaper-rx-9050-8gb-gddr6",
+          "store_id": "vishal",
+          "locked": false
+        },
+        "motherboard": {
+          "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+          "store_id": "mdcomputers",
+          "locked": false
+        },
+        "ram": {
+          "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+          "store_id": "primeabgb",
+          "locked": false
+        },
+        "storage": {
+          "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
+          "store_id": "mdcomputers",
+          "locked": false
+        },
+        "case": {
+          "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+          "store_id": "ezpz",
+          "locked": false
+        },
+        "cooler": {
+          "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+          "store_id": "vedant",
+          "locked": false
+        },
+        "psu": {
+          "part_id": "psu-ant-value-eco500-power-supply-eco-500",
+          "store_id": "variety",
+          "locked": false
+        }
+      },
+      "summary": {
+        "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+        "gpu": "PowerColor Reaper RX 9050 8GB GDDR6 Graphics Card",
+        "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+        "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
+      },
+      "avg_fps": {
+        "1080p": 138.6,
+        "1440p": 99.6,
+        "4K": 57.7,
+        "active": 138.6
+      },
+      "resolution": "1080p",
+      "tier_rating": "Strong 1080p High-FPS",
+      "error_count": 0,
+      "dynamic": true
+    },
+    {
+      "id": "preset-gaming-1440p",
+      "name": "1440p Sweet-Spot Gaming",
+      "description": "Balanced live-priced 1440p AAA & competitive build",
+      "use_case": "1440p_gaming",
+      "region": "IN",
+      "currency": "INR",
+      "budget_native": 145000.0,
+      "total_price": 143206.0,
+      "parts": {
+        "cpu": {
+          "part_id": "cpu-amd-7950x",
+          "store_id": "elitehubs",
+          "locked": false
+        },
+        "gpu": {
+          "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+          "store_id": "computech",
+          "locked": false
+        },
+        "motherboard": {
+          "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+          "store_id": "mdcomputers",
+          "locked": false
+        },
+        "ram": {
+          "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+          "store_id": "primeabgb",
+          "locked": false
+        },
+        "storage": {
+          "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+          "store_id": "vedant",
+          "locked": false
+        },
+        "case": {
+          "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+          "store_id": "ezpz",
+          "locked": false
+        },
+        "cooler": {
+          "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+          "store_id": "vedant",
+          "locked": false
+        },
+        "psu": {
+          "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+          "store_id": "ezpz",
+          "locked": false
+        }
+      },
+      "summary": {
+        "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+        "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
+        "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+        "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+      },
+      "avg_fps": {
+        "1080p": 232.3,
+        "1440p": 171.8,
+        "4K": 98.9,
+        "active": 171.8
+      },
+      "resolution": "1440p",
+      "tier_rating": "High-End 1440p / 4K",
+      "error_count": 0,
+      "dynamic": true
+    },
+    {
+      "id": "preset-creator-work",
+      "name": "Creator & 3D Workstation",
+      "description": "Multi-core CPU + GPU workstation from live listings",
+      "use_case": "video_3d",
+      "region": "IN",
+      "currency": "INR",
+      "budget_native": 175000.0,
+      "total_price": 174189.0,
+      "parts": {
+        "cpu": {
+          "part_id": "cpu-amd-9950x3d",
+          "store_id": "variety",
+          "locked": false
+        },
+        "gpu": {
+          "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+          "store_id": "computech",
+          "locked": false
+        },
+        "motherboard": {
+          "part_id": "motherboard-gigabyte-x870-x-wifi7-ddr5-amd-motherboard",
+          "store_id": "elitehubs",
+          "locked": false
+        },
+        "ram": {
+          "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+          "store_id": "primeabgb",
+          "locked": false
+        },
+        "storage": {
+          "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+          "store_id": "elitehubs",
+          "locked": false
+        },
+        "case": {
+          "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+          "store_id": "ezpz",
+          "locked": false
+        },
+        "cooler": {
+          "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+          "store_id": "vedant",
+          "locked": false
+        },
+        "psu": {
+          "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+          "store_id": "ezpz",
+          "locked": false
+        }
+      },
+      "summary": {
+        "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+        "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+        "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+        "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+      },
+      "avg_fps": {
+        "1080p": 162.8,
+        "1440p": 116.7,
+        "4K": 67.7,
+        "active": 116.7
+      },
+      "resolution": "1440p",
+      "tier_rating": "Strong 1080p High-FPS",
+      "error_count": 0,
+      "dynamic": true
+    },
+    {
+      "id": "preset-4k-ai-flagship",
+      "name": "4K Ultra & Local AI",
+      "description": "High-VRAM enthusiast rig built from live flagship stock",
+      "use_case": "4k_gaming",
+      "region": "IN",
+      "currency": "INR",
+      "budget_native": 270000.0,
+      "total_price": 263053.0,
+      "parts": {
+        "cpu": {
+          "part_id": "cpu-amd-9950x3d",
+          "store_id": "variety",
+          "locked": false
+        },
+        "gpu": {
+          "part_id": "gpu-asrock-amd-radeon-rx-7900-xtx-24gb",
+          "store_id": "vedant",
+          "locked": false
+        },
+        "motherboard": {
+          "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+          "store_id": "mdcomputers",
+          "locked": false
+        },
+        "ram": {
+          "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+          "store_id": "primeabgb",
+          "locked": false
+        },
+        "storage": {
+          "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+          "store_id": "vedant",
+          "locked": false
+        },
+        "case": {
+          "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+          "store_id": "ezpz",
+          "locked": false
+        },
+        "cooler": {
+          "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+          "store_id": "vedant",
+          "locked": false
+        },
+        "psu": {
+          "part_id": "psu-cooler-master-mwe-gold-v2-1050w-atx",
+          "store_id": "ezpz",
+          "locked": false
+        }
+      },
+      "summary": {
+        "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+        "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
+        "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+        "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+      },
+      "avg_fps": {
+        "1080p": 271.6,
+        "1440p": 211.1,
+        "4K": 121.3,
+        "active": 121.3
+      },
+      "resolution": "4K",
+      "tier_rating": "High-End 1440p / 4K",
+      "error_count": 0,
+      "dynamic": true
+    }
+  ],
+  "generated_at": "2026-12-21T20:34:00+00:00",
+  "last_synced": "2026-12-21T20:34:00+00:00",
+  "by_region": {
+    "IN": {
+      "available": true,
+      "message": "",
+      "missing_categories": [],
+      "region": "IN",
+      "currency": "INR",
+      "presets": [
+        {
+          "id": "preset-esports-1080p",
+          "name": "1080p Esports Value",
+          "description": "Best-value live rig for high-FPS 1080p competitive play",
+          "use_case": "1080p_esports",
+          "region": "IN",
+          "currency": "INR",
+          "budget_native": 85000.0,
+          "total_price": 84835.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-powercolor-reaper-rx-9050-8gb-gddr6",
+              "store_id": "vishal",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+              "store_id": "ezpz",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-value-eco500-power-supply-eco-500",
+              "store_id": "variety",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "PowerColor Reaper RX 9050 8GB GDDR6 Graphics Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
+          },
+          "avg_fps": {
+            "1080p": 138.6,
+            "1440p": 99.6,
+            "4K": 57.7,
+            "active": 138.6
+          },
+          "resolution": "1080p",
+          "tier_rating": "Strong 1080p High-FPS",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-gaming-1440p",
+          "name": "1440p Sweet-Spot Gaming",
+          "description": "Balanced live-priced 1440p AAA & competitive build",
+          "use_case": "1440p_gaming",
+          "region": "IN",
+          "currency": "INR",
+          "budget_native": 145000.0,
+          "total_price": 143206.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+              "store_id": "ezpz",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+          },
+          "avg_fps": {
+            "1080p": 232.3,
+            "1440p": 171.8,
+            "4K": 98.9,
+            "active": 171.8
+          },
+          "resolution": "1440p",
+          "tier_rating": "High-End 1440p / 4K",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-creator-work",
+          "name": "Creator & 3D Workstation",
+          "description": "Multi-core CPU + GPU workstation from live listings",
+          "use_case": "video_3d",
+          "region": "IN",
+          "currency": "INR",
+          "budget_native": 175000.0,
+          "total_price": 174189.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-9950x3d",
+              "store_id": "variety",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-x870-x-wifi7-ddr5-amd-motherboard",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+              "store_id": "ezpz",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+          },
+          "avg_fps": {
+            "1080p": 162.8,
+            "1440p": 116.7,
+            "4K": 67.7,
+            "active": 116.7
+          },
+          "resolution": "1440p",
+          "tier_rating": "Strong 1080p High-FPS",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-4k-ai-flagship",
+          "name": "4K Ultra & Local AI",
+          "description": "High-VRAM enthusiast rig built from live flagship stock",
+          "use_case": "4k_gaming",
+          "region": "IN",
+          "currency": "INR",
+          "budget_native": 270000.0,
+          "total_price": 263053.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-9950x3d",
+              "store_id": "variety",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-amd-radeon-rx-7900-xtx-24gb",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+              "store_id": "ezpz",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-cooler-master-mwe-gold-v2-1050w-atx",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+            "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+          },
+          "avg_fps": {
+            "1080p": 271.6,
+            "1440p": 211.1,
+            "4K": 121.3,
+            "active": 121.3
+          },
+          "resolution": "4K",
+          "tier_rating": "High-End 1440p / 4K",
+          "error_count": 0,
+          "dynamic": true
+        }
+      ]
+    },
+    "US": {
+      "available": true,
+      "message": "",
+      "missing_categories": [],
+      "region": "US",
+      "currency": "USD",
+      "presets": [
+        {
+          "id": "preset-esports-1080p",
+          "name": "1080p Esports Value",
+          "description": "Best-value live rig for high-FPS 1080p competitive play",
+          "use_case": "1080p_esports",
+          "region": "US",
+          "currency": "USD",
+          "budget_native": 900.0,
+          "total_price": 875.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-gigabyte-rtx-3050-windforce-oc-v2-6gb",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-value-eco500-power-supply-eco-500",
+              "store_id": "variety",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
+          },
+          "avg_fps": {
+            "1080p": 104.3,
+            "1440p": 75.3,
+            "4K": 44.3,
+            "active": 104.3
+          },
+          "resolution": "1080p",
+          "tier_rating": "Entry 1080p",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-gaming-1440p",
+          "name": "1440p Sweet-Spot Gaming",
+          "description": "Balanced live-priced 1440p AAA & competitive build",
+          "use_case": "1440p_gaming",
+          "region": "US",
+          "currency": "USD",
+          "budget_native": 1550.0,
+          "total_price": 1548.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+          },
+          "avg_fps": {
+            "1080p": 232.3,
+            "1440p": 171.8,
+            "4K": 98.9,
+            "active": 171.8
+          },
+          "resolution": "1440p",
+          "tier_rating": "High-End 1440p / 4K",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-creator-work",
+          "name": "Creator & 3D Workstation",
+          "description": "Multi-core CPU + GPU workstation from live listings",
+          "use_case": "video_3d",
+          "region": "US",
+          "currency": "USD",
+          "budget_native": 1900.0,
+          "total_price": 1881.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-9950x3d",
+              "store_id": "variety",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-x870-x-wifi7-ddr5-amd-motherboard",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+          },
+          "avg_fps": {
+            "1080p": 162.8,
+            "1440p": 116.7,
+            "4K": 67.7,
+            "active": 116.7
+          },
+          "resolution": "1440p",
+          "tier_rating": "Strong 1080p High-FPS",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-4k-ai-flagship",
+          "name": "4K Ultra & Local AI",
+          "description": "High-VRAM enthusiast rig built from live flagship stock",
+          "use_case": "4k_gaming",
+          "region": "US",
+          "currency": "USD",
+          "budget_native": 2900.0,
+          "total_price": 2842.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-9950x3d",
+              "store_id": "variety",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-amd-radeon-rx-7900-xtx-24gb",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-cooler-master-mwe-gold-v2-1050w-atx",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+            "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+          },
+          "avg_fps": {
+            "1080p": 271.6,
+            "1440p": 211.1,
+            "4K": 121.3,
+            "active": 121.3
+          },
+          "resolution": "4K",
+          "tier_rating": "High-End 1440p / 4K",
+          "error_count": 0,
+          "dynamic": true
+        }
+      ]
+    },
+    "UK": {
+      "available": true,
+      "message": "",
+      "missing_categories": [],
+      "region": "UK",
+      "currency": "GBP",
+      "presets": [
+        {
+          "id": "preset-esports-1080p",
+          "name": "1080p Esports Value",
+          "description": "Best-value live rig for high-FPS 1080p competitive play",
+          "use_case": "1080p_esports",
+          "region": "UK",
+          "currency": "GBP",
+          "budget_native": 700.0,
+          "total_price": 684.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-gigabyte-rtx-3050-windforce-oc-v2-6gb",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-value-eco500-power-supply-eco-500",
+              "store_id": "variety",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
+          },
+          "avg_fps": {
+            "1080p": 104.3,
+            "1440p": 75.3,
+            "4K": 44.3,
+            "active": 104.3
+          },
+          "resolution": "1080p",
+          "tier_rating": "Entry 1080p",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-gaming-1440p",
+          "name": "1440p Sweet-Spot Gaming",
+          "description": "Balanced live-priced 1440p AAA & competitive build",
+          "use_case": "1440p_gaming",
+          "region": "UK",
+          "currency": "GBP",
+          "budget_native": 1200.0,
+          "total_price": 1134.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+          },
+          "avg_fps": {
+            "1080p": 232.3,
+            "1440p": 171.8,
+            "4K": 98.9,
+            "active": 171.8
+          },
+          "resolution": "1440p",
+          "tier_rating": "High-End 1440p / 4K",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-creator-work",
+          "name": "Creator & 3D Workstation",
+          "description": "Multi-core CPU + GPU workstation from live listings",
+          "use_case": "video_3d",
+          "region": "UK",
+          "currency": "GBP",
+          "budget_native": 1500.0,
+          "total_price": 1471.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-9950x3d",
+              "store_id": "variety",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-x870-x-wifi7-ddr5-amd-motherboard",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+          },
+          "avg_fps": {
+            "1080p": 162.8,
+            "1440p": 116.7,
+            "4K": 67.7,
+            "active": 116.7
+          },
+          "resolution": "1440p",
+          "tier_rating": "Strong 1080p High-FPS",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-4k-ai-flagship",
+          "name": "4K Ultra & Local AI",
+          "description": "High-VRAM enthusiast rig built from live flagship stock",
+          "use_case": "4k_gaming",
+          "region": "UK",
+          "currency": "GBP",
+          "budget_native": 2250.0,
+          "total_price": 2222.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-9950x3d",
+              "store_id": "variety",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-amd-radeon-rx-7900-xtx-24gb",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-cooler-master-mwe-gold-v2-1050w-atx",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+            "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+          },
+          "avg_fps": {
+            "1080p": 271.6,
+            "1440p": 211.1,
+            "4K": 121.3,
+            "active": 121.3
+          },
+          "resolution": "4K",
+          "tier_rating": "High-End 1440p / 4K",
+          "error_count": 0,
+          "dynamic": true
+        }
+      ]
+    },
+    "EU": {
+      "available": true,
+      "message": "",
+      "missing_categories": [],
+      "region": "EU",
+      "currency": "EUR",
+      "presets": [
+        {
+          "id": "preset-esports-1080p",
+          "name": "1080p Esports Value",
+          "description": "Best-value live rig for high-FPS 1080p competitive play",
+          "use_case": "1080p_esports",
+          "region": "EU",
+          "currency": "EUR",
+          "budget_native": 850.0,
+          "total_price": 844.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-gigabyte-rtx-3050-windforce-oc-v2-6gb",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+              "store_id": "ezpz",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-value-eco500-power-supply-eco-500",
+              "store_id": "variety",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+          },
+          "avg_fps": {
+            "1080p": 104.3,
+            "1440p": 75.3,
+            "4K": 44.3,
+            "active": 104.3
+          },
+          "resolution": "1080p",
+          "tier_rating": "Entry 1080p",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-gaming-1440p",
+          "name": "1440p Sweet-Spot Gaming",
+          "description": "Balanced live-priced 1440p AAA & competitive build",
+          "use_case": "1440p_gaming",
+          "region": "EU",
+          "currency": "EUR",
+          "budget_native": 1450.0,
+          "total_price": 1448.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+              "store_id": "ezpz",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+          },
+          "avg_fps": {
+            "1080p": 232.3,
+            "1440p": 171.8,
+            "4K": 98.9,
+            "active": 171.8
+          },
+          "resolution": "1440p",
+          "tier_rating": "High-End 1440p / 4K",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-creator-work",
+          "name": "Creator & 3D Workstation",
+          "description": "Multi-core CPU + GPU workstation from live listings",
+          "use_case": "video_3d",
+          "region": "EU",
+          "currency": "EUR",
+          "budget_native": 1800.0,
+          "total_price": 1762.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-9950x3d",
+              "store_id": "variety",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-x870-x-wifi7-ddr5-amd-motherboard",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+              "store_id": "ezpz",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-esports-fg850-v2-850w-80-plus",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+          },
+          "avg_fps": {
+            "1080p": 162.8,
+            "1440p": 116.7,
+            "4K": 67.7,
+            "active": 116.7
+          },
+          "resolution": "1440p",
+          "tier_rating": "Strong 1080p High-FPS",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-4k-ai-flagship",
+          "name": "4K Ultra & Local AI",
+          "description": "High-VRAM enthusiast rig built from live flagship stock",
+          "use_case": "4k_gaming",
+          "region": "EU",
+          "currency": "EUR",
+          "budget_native": 2700.0,
+          "total_price": 2659.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-9950x3d",
+              "store_id": "variety",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-asrock-amd-radeon-rx-7900-xtx-24gb",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
+              "store_id": "primeabgb",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-ant-esports-si27-atx-mid-tower-case",
+              "store_id": "ezpz",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-cooler-master-mwe-gold-v2-1050w-atx",
+              "store_id": "ezpz",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
+            "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
+            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+          },
+          "avg_fps": {
+            "1080p": 271.6,
+            "1440p": 211.1,
+            "4K": 121.3,
+            "active": 121.3
+          },
+          "resolution": "4K",
+          "tier_rating": "High-End 1440p / 4K",
+          "error_count": 0,
+          "dynamic": true
+        }
+      ]
+    }
+  }
+}
