@@ -1,0 +1,49 @@
+name: Sync Live Store Prices & Update GitHub Pages
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "build.py"
+      - "frontend/**"
+      - ".github/workflows/sync-pages.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-pages
+  cancel-in-progress: false
+
+jobs:
+  sync-and-export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync live Indian PC stores and export static snapshot
+        env:
+          PYTHONUTF8: "1"
+        run: python3 build.py --export-static
+
+      - name: Commit updated docs snapshot
+        run: |
+          if [ -n "$(git status --porcelain docs/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/
+            git commit -m "chore(data): refresh live store snapshot"
+            git push
+          else
+            echo "No changes to docs/ snapshot."
+          fi

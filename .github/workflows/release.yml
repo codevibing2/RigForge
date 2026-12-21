@@ -1,0 +1,96 @@
+name: Build & Publish RigForge Release
+
+on:
+  push:
+    tags:
+      - "v*"
+    branches:
+      - main
+    paths:
+      - "VERSION"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to create or update (e.g. v1.0.0)"
+        required: false
+        default: "v1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit & integration tests
+        env:
+          PYTHONUTF8: "1"
+          RIGFORGE_QUIET: "1"
+        run: python -m unittest discover -s tests -v
+
+      - name: Build dist/rigforge.pyz and dist/RigForge.exe
+        env:
+          PYTHONUTF8: "1"
+        run: python build.py
+
+      - name: Verify release artifacts exist
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "dist/RigForge.exe")) { throw "Missing dist/RigForge.exe" }
+          if (-not (Test-Path "dist/rigforge.pyz")) { throw "Missing dist/rigforge.pyz" }
+          Get-Item dist/RigForge.exe, dist/rigforge.pyz | Format-Table Name, Length
+
+      - name: Publish GitHub Release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_TAG: ${{ inputs.tag }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if ($env:GITHUB_REF_TYPE -eq "tag") {
+            $tag = $env:GITHUB_REF_NAME
+          } elseif ($env:INPUT_TAG) {
+            $tag = $env:INPUT_TAG
+          } elseif (Test-Path "VERSION") {
+            $tag = (Get-Content "VERSION" -Raw).Trim()
+          } else {
+            $tag = "v1.0.0"
+          }
+
+          $notes = @(
+            "## RigForge $tag",
+            "",
+            "### Downloads",
+            '- **RigForge.exe** — Native Windows launcher (double-click to run local studio server on `http://127.0.0.1:8765`).',
+            '- **rigforge.pyz** — Cross-platform single-file Python 3 zipapp (`python3 rigforge.pyz`).',
+            "",
+            "### Highlights",
+            "- 100% authentic live Indian store listings (zero synthetic/placeholder parts).",
+            '- Hybrid local engine: when `RigForge.exe` is running locally, the GitHub Pages web app automatically connects to `http://127.0.0.1:8765` to unlock live on-demand scraping and URL imports.'
+          ) -join "`n"
+
+          $exists = $true
+          try {
+            gh release view $tag *> $null
+            if ($LASTEXITCODE -ne 0) { $exists = $false }
+          } catch {
+            $exists = $false
+          }
+
+          if ($exists) {
+            if ($env:EVENT_NAME -eq "push" -and $env:GITHUB_REF_TYPE -ne "tag") {
+              Write-Host "Release $tag already exists; skipping."
+            } else {
+              gh release upload $tag dist/RigForge.exe dist/rigforge.pyz --clobber
+            }
+          } else {
+            gh release create $tag dist/RigForge.exe dist/rigforge.pyz --title "RigForge $tag" --notes $notes
+          }
