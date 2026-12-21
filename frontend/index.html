@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RigForge — PC Building Studio</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="topbar-left">
+      <div class="brand" id="brandHome" title="RigForge PC Building Studio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+            <rect x="2" y="2" width="24" height="24" rx="6" stroke="currentColor" stroke-width="2"/>
+            <path d="M8 9h12v10H8z" stroke="#38bdf8" stroke-width="1.8"/>
+            <path d="M12 12h4v4h-4z" fill="#38bdf8"/>
+            <path d="M5 12h3M5 16h3M20 12h3M20 16h3M12 5v4M16 5v4M12 19v4M16 19v4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-name">RIGFORGE</div>
+          <div class="brand-sub">PC STUDIO</div>
+        </div>
+      </div>
+
+      <div class="build-title-wrap">
+        <input id="activeBuildName" class="build-title-input" type="text" value="Custom PC Build" aria-label="Active Build Name" />
+        <select id="quickBuildSwitcher" class="compact-select" aria-label="Load saved build"></select>
+      </div>
+    </div>
+
+    <div class="topbar-center">
+      <div class="telemetry-budget">
+        <div class="telemetry-row">
+          <span class="mono strong" id="hudTotalSpend">₹0</span>
+          <span class="muted">of</span>
+          <button class="budget-edit-btn mono" id="hudBudgetBtn" title="Click to change budget target">₹1,50,000</button>
+          <span class="pill pill-sm" id="hudBudgetDelta">—</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="hudBudgetBar" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="telemetry-pills">
+        <span class="pill pill-ok" id="hudCompatPill">OK</span>
+        <span class="pill pill-info mono" id="hudWattPill">0W</span>
+        <span class="pill pill-accent mono" id="hudFpsPill" title="Estimated Avg FPS (1440p)">0 FPS</span>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <select id="regionSelect" class="compact-select" title="Select store region & currency">
+        <option value="IN">IN · ₹ INR</option>
+        <option value="US">US · $ USD</option>
+        <option value="UK">UK · £ GBP</option>
+        <option value="EU">EU · € EUR</option>
+      </select>
+
+      <label class="toggle-chip" title="Apply realistic used-market pricing multipliers">
+        <input type="checkbox" id="usedModeToggle" />
+        <span>Used</span>
+      </label>
+
+      <button class="btn btn-ghost btn-sm" id="quickSyncBtn" title="Sync live prices & stock from regional stores">
+        <span class="sync-dot" id="syncDot"></span>
+        <span id="quickSyncLabel">Sync</span>
+      </button>
+
+      <button class="btn btn-ghost btn-icon" id="themeToggleBtn" title="Toggle Dark / Light theme" aria-label="Toggle theme">
+        ◐
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-tabs" id="navTabs" role="tablist">
+    <button class="nav-tab active" data-tab="builder" role="tab">PC Builder</button>
+    <button class="nav-tab" data-tab="autobuilder" role="tab">Auto-Builder</button>
+    <button class="nav-tab" data-tab="catalog" role="tab">Catalog &amp; Deals</button>
+    <button class="nav-tab" data-tab="laptops" role="tab">Laptops</button>
+    <button class="nav-tab" data-tab="analytics" role="tab">Performance &amp; AI</button>
+    <button class="nav-tab" data-tab="compare" role="tab">Compare &amp; Checklist</button>
+    <button class="nav-tab" data-tab="stores" role="tab">Live Stores &amp; Sync</button>
+    <div class="nav-meta muted mono" id="catalogMetaCount">Loading catalog…</div>
+  </nav>
+
+  <main class="workspace" id="workspace">
+    <section class="tab-panel active" id="panel-builder"></section>
+    <section class="tab-panel" id="panel-autobuilder"></section>
+    <section class="tab-panel" id="panel-catalog"></section>
+    <section class="tab-panel" id="panel-analytics"></section>
+    <section class="tab-panel" id="panel-compare"></section>
+    <section class="tab-panel" id="panel-stores"></section>
+  </main>
+
+  <!-- Slide-over Part Detail Drawer -->
+  <div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+  <aside class="drawer hidden" id="partDrawer" aria-label="Part Details">
+    <div class="drawer-header">
+      <div>
+        <div class="eyebrow" id="drawerCategory">COMPONENT</div>
+        <h2 id="drawerTitle">Part Name</h2>
+      </div>
+      <button class="btn btn-ghost btn-icon" id="closeDrawerBtn" aria-label="Close">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- Universal Modal -->
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal" id="modalBox" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modalTitle">Modal</h3>
+        <button class="btn btn-ghost btn-icon" id="closeModalBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-stack" id="toastStack"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
