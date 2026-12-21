@@ -364,10 +364,23 @@ def export_static_site(
     else:
         active_db_path = db_path
 
+    import socket
+
+    prev_timeout = socket.getdefaulttimeout()
+    socket.setdefaulttimeout(12.0)
     db = Database(str(active_db_path))
     try:
         seed_database(db)
-        sync_mgr = SyncManager(db, max_workers=4)
+        sync_mgr = SyncManager(db, max_workers=9)
+
+        # Keep per-request timeouts bounded so geo-blocked/tarpitted stores fail fast on CI
+        for st in db.list_stores():
+            cfg = dict(st.get("config") or {})
+            cfg.setdefault("timeout", 10.0)
+            cfg.setdefault("max_retries", 1)
+            st_copy = dict(st)
+            st_copy["config"] = cfg
+            db.upsert_store(st_copy)
 
         print("Refreshing live FX rates...", flush=True)
         try:
@@ -547,6 +560,7 @@ def export_static_site(
         print(f"  - docs/data/parts.json     ({pt_sz:,} bytes, {len(exported_parts)} live parts)", flush=True)
         return 0
     finally:
+        socket.setdefaulttimeout(prev_timeout)
         db.close_all()
         if tmp_ctx is not None:
             tmp_ctx.cleanup()
