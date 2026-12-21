@@ -1,0 +1,25 @@
+# Local SQLite database & WAL journals
+data/rigforge.db
+data/rigforge.db-shm
+data/rigforge.db-wal
+data/rigforge.db*
+
+# Build outputs (published via GitHub Releases, not tracked in git)
+dist/
+build/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
