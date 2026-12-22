@@ -5,7 +5,7 @@ A feature-packed, zero-dependency PC building studio for designing, optimizing, 
 ## Live Web App & Hybrid Local Engine
 
 - **GitHub Pages Live Site**: `https://codevibing2.github.io/RigForge/`
-  - Auto-updated every **6 hours** via GitHub Actions with fresh live Indian store prices & stock snapshots (`docs/data/*.json`).
+  - Auto-updated every **6 hours** via GitHub Actions using direct Pages artifact deployment (`actions/upload-pages-artifact` + `actions/deploy-pages`) — keeping fresh live Indian store prices & stock snapshots without bloating Git history.
   - Full client-side compatibility engine, physical clearance checks, 10-game FPS & bottleneck scoring, Local AI/LLM VRAM estimator, Smart Budget Auto-Builder, and `localStorage` saved builds work standalone in any browser.
   - **Hybrid Local Engine**: When `RigForge.exe` or `rigforge.pyz` is running locally on `http://127.0.0.1:8765`, the GitHub Pages site automatically connects to it (via Private Network Access CORS) to unlock live on-demand store scraping and direct product URL imports!
 - **GitHub Releases**: Download prebuilt `RigForge.exe` (Windows) and `rigforge.pyz` (cross-platform) from the [Releases](https://github.com/codevibing2/RigForge/releases) page.
@@ -47,7 +47,7 @@ To rebuild:
 ```bash
 ./build.py                  # Linux/macOS (uses Wine Mono for RigForge.exe)
 ./build.py --skip-windows   # Linux zipapp only
-./build.py --export-static  # Sync live stores & export static GitHub Pages snapshot to docs/
+./build.py --export-static  # Sync live stores & export static GitHub Pages snapshot (default: docs/, or --static-out DIR)
 python build.py             # Windows (uses built-in .NET Framework csc.exe)
 ```
 
