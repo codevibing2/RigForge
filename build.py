@@ -343,6 +343,7 @@ def export_static_site(
     region: str = "IN",
     db_path: Optional[Path] = None,
     skip_sync: bool = False,
+    min_parts: int = 0,
 ) -> int:
     """Run live store sync and export static GitHub Pages site + JSON snapshots into docs/."""
     if str(ROOT) not in sys.path:
@@ -479,6 +480,13 @@ def export_static_site(
         if not exported_parts:
             print("ERROR: Exported parts list is empty after filtering live offers.", file=sys.stderr)
             return 1
+        if min_parts > 0 and len(exported_parts) < min_parts:
+            print(
+                f"ERROR: Exported only {len(exported_parts)} live parts (minimum required: {min_parts}); "
+                "refusing to publish degraded static snapshot.",
+                file=sys.stderr,
+            )
+            return 1
 
         stores_list = db.list_stores()
         scrapers_list = sync_mgr.list_registered_scrapers(include_disabled=False, include_templates=False)
@@ -553,11 +561,31 @@ def export_static_site(
         pr_sz = _write_json(data_dir / "presets.json", presets_payload, compact=False)
         pt_sz = _write_json(data_dir / "parts.json", parts_payload, compact=True)
 
+        total_site_bytes = sum(p.stat().st_size for p in docs_dir.rglob("*") if p.is_file())
+        pages_limit_bytes = 1_000_000_000  # GitHub Pages published site limit (1 GB)
+        warn_limit_bytes = 50_000_000
+        out_label = docs_dir.name or str(docs_dir)
         print(f"Exported static site to {docs_dir}:", flush=True)
-        print(f"  - docs/data/bootstrap.json ({b_sz:,} bytes)", flush=True)
-        print(f"  - docs/data/stores.json    ({s_sz:,} bytes)", flush=True)
-        print(f"  - docs/data/presets.json   ({pr_sz:,} bytes)", flush=True)
-        print(f"  - docs/data/parts.json     ({pt_sz:,} bytes, {len(exported_parts)} live parts)", flush=True)
+        print(f"  - {out_label}/data/bootstrap.json ({b_sz:,} bytes)", flush=True)
+        print(f"  - {out_label}/data/stores.json    ({s_sz:,} bytes)", flush=True)
+        print(f"  - {out_label}/data/presets.json   ({pr_sz:,} bytes)", flush=True)
+        print(f"  - {out_label}/data/parts.json     ({pt_sz:,} bytes, {len(exported_parts)} live parts)", flush=True)
+        print(
+            f"  - Total static bundle:            {total_site_bytes:,} bytes "
+            f"({total_site_bytes / (1024 * 1024):.2f} MiB)",
+            flush=True,
+        )
+        if total_site_bytes > pages_limit_bytes:
+            print(
+                f"ERROR: Exported static site ({total_site_bytes:,} bytes) exceeds GitHub Pages 1 GB limit.",
+                file=sys.stderr,
+            )
+            return 1
+        if total_site_bytes > warn_limit_bytes:
+            print(
+                f"WARNING: Exported static site ({total_site_bytes / (1024 * 1024):.2f} MiB) exceeds 50 MiB target.",
+                file=sys.stderr,
+            )
         return 0
     finally:
         socket.setdefaulttimeout(prev_timeout)
@@ -595,6 +623,12 @@ def main() -> int:
         action="store_true",
         help="With --export-static and --static-db, export existing DB without re-scraping",
     )
+    parser.add_argument(
+        "--min-parts",
+        type=int,
+        default=0,
+        help="Optional minimum live part count required for --export-static (0 disables check)",
+    )
     args = parser.parse_args()
 
     if args.export_static:
@@ -604,6 +638,7 @@ def main() -> int:
             region=args.static_region,
             db_path=db_opt,
             skip_sync=args.no_sync and db_opt is not None,
+            min_parts=max(0, args.min_parts),
         )
 
     ico = generate_ico(ICON_PATH)
