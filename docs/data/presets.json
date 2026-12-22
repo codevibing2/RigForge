@@ -13,7 +13,7 @@
       "region": "IN",
       "currency": "INR",
       "budget_native": 85000.0,
-      "total_price": 84835.0,
+      "total_price": 84407.0,
       "parts": {
         "cpu": {
           "part_id": "cpu-amd-7950x",
@@ -21,8 +21,8 @@
           "locked": false
         },
         "gpu": {
-          "part_id": "gpu-powercolor-reaper-rx-9050-8gb-gddr6",
-          "store_id": "vishal",
+          "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+          "store_id": "computech",
           "locked": false
         },
         "motherboard": {
@@ -31,13 +31,13 @@
           "locked": false
         },
         "ram": {
-          "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-          "store_id": "primeabgb",
+          "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+          "store_id": "elitehubs",
           "locked": false
         },
         "storage": {
-          "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
-          "store_id": "mdcomputers",
+          "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+          "store_id": "elitehubs",
           "locked": false
         },
         "case": {
@@ -46,7 +46,7 @@
           "locked": false
         },
         "cooler": {
-          "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+          "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
           "store_id": "vedant",
           "locked": false
         },
@@ -58,15 +58,15 @@
       },
       "summary": {
         "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-        "gpu": "PowerColor Reaper RX 9050 8GB GDDR6 Graphics Card",
-        "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-        "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
+        "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+        "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+        "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
       },
       "avg_fps": {
-        "1080p": 138.6,
-        "1440p": 99.6,
-        "4K": 57.7,
-        "active": 138.6
+        "1080p": 157.0,
+        "1440p": 112.7,
+        "4K": 65.3,
+        "active": 157.0
       },
       "resolution": "1080p",
       "tier_rating": "Strong 1080p High-FPS",
@@ -81,7 +81,7 @@
       "region": "IN",
       "currency": "INR",
       "budget_native": 145000.0,
-      "total_price": 143206.0,
+      "total_price": 141471.0,
       "parts": {
         "cpu": {
           "part_id": "cpu-amd-7950x",
@@ -89,7 +89,7 @@
           "locked": false
         },
         "gpu": {
-          "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+          "part_id": "gpu-amd-radeon-pro-w5700-8gb-gddr6-256bit",
           "store_id": "computech",
           "locked": false
         },
@@ -99,8 +99,8 @@
           "locked": false
         },
         "ram": {
-          "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-          "store_id": "primeabgb",
+          "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+          "store_id": "elitehubs",
           "locked": false
         },
         "storage": {
@@ -126,15 +126,15 @@
       },
       "summary": {
         "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-        "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
-        "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+        "gpu": "AMD Radeon Pro W5700 8GB GDDR6 256Bit Professional Graphics Card",
+        "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
         "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
       },
       "avg_fps": {
-        "1080p": 232.3,
-        "1440p": 171.8,
-        "4K": 98.9,
-        "active": 171.8
+        "1080p": 228.1,
+        "1440p": 172.3,
+        "4K": 99.0,
+        "active": 172.3
       },
       "resolution": "1440p",
       "tier_rating": "High-End 1440p / 4K",
@@ -149,7 +149,7 @@
       "region": "IN",
       "currency": "INR",
       "budget_native": 175000.0,
-      "total_price": 174189.0,
+      "total_price": 173237.0,
       "parts": {
         "cpu": {
           "part_id": "cpu-amd-9950x3d",
@@ -157,8 +157,8 @@
           "locked": false
         },
         "gpu": {
-          "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
-          "store_id": "computech",
+          "part_id": "gpu-colorful-geforce-rtx-5060-ti-ultra-duo",
+          "store_id": "vishal",
           "locked": false
         },
         "motherboard": {
@@ -167,8 +167,8 @@
           "locked": false
         },
         "ram": {
-          "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-          "store_id": "primeabgb",
+          "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+          "store_id": "elitehubs",
           "locked": false
         },
         "storage": {
@@ -194,18 +194,18 @@
       },
       "summary": {
         "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
-        "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
-        "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+        "gpu": "Colorful GeForce RTX 5060 Ti Ultra DUO OC 8GB GDDR7 Graphics Card, Black",
+        "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
         "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
       },
       "avg_fps": {
-        "1080p": 162.8,
-        "1440p": 116.7,
-        "4K": 67.7,
-        "active": 116.7
+        "1080p": 205.0,
+        "1440p": 146.7,
+        "4K": 84.9,
+        "active": 146.7
       },
       "resolution": "1440p",
-      "tier_rating": "Strong 1080p High-FPS",
+      "tier_rating": "Sweet-Spot 1440p",
       "error_count": 0,
       "dynamic": true
     },
@@ -217,7 +217,7 @@
       "region": "IN",
       "currency": "INR",
       "budget_native": 270000.0,
-      "total_price": 263053.0,
+      "total_price": 266787.0,
       "parts": {
         "cpu": {
           "part_id": "cpu-amd-9950x3d",
@@ -235,13 +235,13 @@
           "locked": false
         },
         "ram": {
-          "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-          "store_id": "primeabgb",
+          "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+          "store_id": "elitehubs",
           "locked": false
         },
         "storage": {
-          "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
-          "store_id": "vedant",
+          "part_id": "storage-adata-xpg-mars-980-blade-2tb-gen5",
+          "store_id": "ezpz",
           "locked": false
         },
         "case": {
@@ -263,8 +263,8 @@
       "summary": {
         "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
         "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
-        "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-        "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+        "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+        "storage": "Adata XPG Mars 980 Blade 2TB Gen5 M.2 NVMe Internal SSD"
       },
       "avg_fps": {
         "1080p": 271.6,
@@ -278,8 +278,8 @@
       "dynamic": true
     }
   ],
-  "generated_at": "2026-12-21T20:34:00+00:00",
-  "last_synced": "2026-12-21T20:34:00+00:00",
+  "generated_at": "2026-12-22T04:34:47+00:00",
+  "last_synced": "2026-12-22T04:34:47+00:00",
   "by_region": {
     "IN": {
       "available": true,
@@ -296,7 +296,7 @@
           "region": "IN",
           "currency": "INR",
           "budget_native": 85000.0,
-          "total_price": 84835.0,
+          "total_price": 84407.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-7950x",
@@ -304,8 +304,8 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-powercolor-reaper-rx-9050-8gb-gddr6",
-              "store_id": "vishal",
+              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+              "store_id": "computech",
               "locked": false
             },
             "motherboard": {
@@ -314,13 +314,13 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
-              "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
-              "store_id": "mdcomputers",
+              "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+              "store_id": "elitehubs",
               "locked": false
             },
             "case": {
@@ -329,7 +329,7 @@
               "locked": false
             },
             "cooler": {
-              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
               "store_id": "vedant",
               "locked": false
             },
@@ -341,15 +341,15 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-            "gpu": "PowerColor Reaper RX 9050 8GB GDDR6 Graphics Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-            "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
+            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
           },
           "avg_fps": {
-            "1080p": 138.6,
-            "1440p": 99.6,
-            "4K": 57.7,
-            "active": 138.6
+            "1080p": 157.0,
+            "1440p": 112.7,
+            "4K": 65.3,
+            "active": 157.0
           },
           "resolution": "1080p",
           "tier_rating": "Strong 1080p High-FPS",
@@ -364,7 +364,7 @@
           "region": "IN",
           "currency": "INR",
           "budget_native": 145000.0,
-          "total_price": 143206.0,
+          "total_price": 141471.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-7950x",
@@ -372,7 +372,7 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+              "part_id": "gpu-amd-radeon-pro-w5700-8gb-gddr6-256bit",
               "store_id": "computech",
               "locked": false
             },
@@ -382,8 +382,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -409,15 +409,15 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-            "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "gpu": "AMD Radeon Pro W5700 8GB GDDR6 256Bit Professional Graphics Card",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
           },
           "avg_fps": {
-            "1080p": 232.3,
-            "1440p": 171.8,
-            "4K": 98.9,
-            "active": 171.8
+            "1080p": 228.1,
+            "1440p": 172.3,
+            "4K": 99.0,
+            "active": 172.3
           },
           "resolution": "1440p",
           "tier_rating": "High-End 1440p / 4K",
@@ -432,7 +432,7 @@
           "region": "IN",
           "currency": "INR",
           "budget_native": 175000.0,
-          "total_price": 174189.0,
+          "total_price": 173237.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-9950x3d",
@@ -440,8 +440,8 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
-              "store_id": "computech",
+              "part_id": "gpu-colorful-geforce-rtx-5060-ti-ultra-duo",
+              "store_id": "vishal",
               "locked": false
             },
             "motherboard": {
@@ -450,8 +450,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -477,18 +477,18 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
-            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "gpu": "Colorful GeForce RTX 5060 Ti Ultra DUO OC 8GB GDDR7 Graphics Card, Black",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
           },
           "avg_fps": {
-            "1080p": 162.8,
-            "1440p": 116.7,
-            "4K": 67.7,
-            "active": 116.7
+            "1080p": 205.0,
+            "1440p": 146.7,
+            "4K": 84.9,
+            "active": 146.7
           },
           "resolution": "1440p",
-          "tier_rating": "Strong 1080p High-FPS",
+          "tier_rating": "Sweet-Spot 1440p",
           "error_count": 0,
           "dynamic": true
         },
@@ -500,7 +500,7 @@
           "region": "IN",
           "currency": "INR",
           "budget_native": 270000.0,
-          "total_price": 263053.0,
+          "total_price": 266787.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-9950x3d",
@@ -518,13 +518,13 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
-              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
-              "store_id": "vedant",
+              "part_id": "storage-adata-xpg-mars-980-blade-2tb-gen5",
+              "store_id": "ezpz",
               "locked": false
             },
             "case": {
@@ -546,8 +546,8 @@
           "summary": {
             "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
             "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+            "storage": "Adata XPG Mars 980 Blade 2TB Gen5 M.2 NVMe Internal SSD"
           },
           "avg_fps": {
             "1080p": 271.6,
@@ -577,7 +577,7 @@
           "region": "US",
           "currency": "USD",
           "budget_native": 900.0,
-          "total_price": 875.0,
+          "total_price": 885.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-7950x",
@@ -585,8 +585,8 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-gigabyte-rtx-3050-windforce-oc-v2-6gb",
-              "store_id": "vedant",
+              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+              "store_id": "computech",
               "locked": false
             },
             "motherboard": {
@@ -595,13 +595,13 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
-              "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
-              "store_id": "mdcomputers",
+              "part_id": "storage-kingston-nv2-2tb-m-2-nvme-gen4",
+              "store_id": "elitehubs",
               "locked": false
             },
             "case": {
@@ -610,7 +610,7 @@
               "locked": false
             },
             "cooler": {
-              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
               "store_id": "vedant",
               "locked": false
             },
@@ -622,18 +622,18 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-            "gpu": "Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-            "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
+            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
           },
           "avg_fps": {
-            "1080p": 104.3,
-            "1440p": 75.3,
-            "4K": 44.3,
-            "active": 104.3
+            "1080p": 157.0,
+            "1440p": 112.7,
+            "4K": 65.3,
+            "active": 157.0
           },
           "resolution": "1080p",
-          "tier_rating": "Entry 1080p",
+          "tier_rating": "Strong 1080p High-FPS",
           "error_count": 0,
           "dynamic": true
         },
@@ -645,7 +645,7 @@
           "region": "US",
           "currency": "USD",
           "budget_native": 1550.0,
-          "total_price": 1548.0,
+          "total_price": 1530.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-7950x",
@@ -653,7 +653,7 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+              "part_id": "gpu-amd-radeon-pro-w5700-8gb-gddr6-256bit",
               "store_id": "computech",
               "locked": false
             },
@@ -663,8 +663,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -690,15 +690,15 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-            "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "gpu": "AMD Radeon Pro W5700 8GB GDDR6 256Bit Professional Graphics Card",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
           },
           "avg_fps": {
-            "1080p": 232.3,
-            "1440p": 171.8,
-            "4K": 98.9,
-            "active": 171.8
+            "1080p": 228.1,
+            "1440p": 172.3,
+            "4K": 99.0,
+            "active": 172.3
           },
           "resolution": "1440p",
           "tier_rating": "High-End 1440p / 4K",
@@ -713,7 +713,7 @@
           "region": "US",
           "currency": "USD",
           "budget_native": 1900.0,
-          "total_price": 1881.0,
+          "total_price": 1872.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-9950x3d",
@@ -721,8 +721,8 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
-              "store_id": "computech",
+              "part_id": "gpu-colorful-geforce-rtx-5060-ti-ultra-duo",
+              "store_id": "vishal",
               "locked": false
             },
             "motherboard": {
@@ -731,8 +731,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -758,18 +758,18 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
-            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "gpu": "Colorful GeForce RTX 5060 Ti Ultra DUO OC 8GB GDDR7 Graphics Card, Black",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
           },
           "avg_fps": {
-            "1080p": 162.8,
-            "1440p": 116.7,
-            "4K": 67.7,
-            "active": 116.7
+            "1080p": 205.0,
+            "1440p": 146.7,
+            "4K": 84.9,
+            "active": 146.7
           },
           "resolution": "1440p",
-          "tier_rating": "Strong 1080p High-FPS",
+          "tier_rating": "Sweet-Spot 1440p",
           "error_count": 0,
           "dynamic": true
         },
@@ -781,7 +781,7 @@
           "region": "US",
           "currency": "USD",
           "budget_native": 2900.0,
-          "total_price": 2842.0,
+          "total_price": 2885.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-9950x3d",
@@ -799,13 +799,13 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
-              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
-              "store_id": "vedant",
+              "part_id": "storage-adata-xpg-mars-980-blade-2tb-gen5",
+              "store_id": "ezpz",
               "locked": false
             },
             "case": {
@@ -827,8 +827,8 @@
           "summary": {
             "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
             "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+            "storage": "Adata XPG Mars 980 Blade 2TB Gen5 M.2 NVMe Internal SSD"
           },
           "avg_fps": {
             "1080p": 271.6,
@@ -858,7 +858,7 @@
           "region": "UK",
           "currency": "GBP",
           "budget_native": 700.0,
-          "total_price": 684.0,
+          "total_price": 693.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-7950x",
@@ -866,75 +866,7 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-gigabyte-rtx-3050-windforce-oc-v2-6gb",
-              "store_id": "vedant",
-              "locked": false
-            },
-            "motherboard": {
-              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
-              "store_id": "mdcomputers",
-              "locked": false
-            },
-            "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
-              "locked": false
-            },
-            "storage": {
-              "part_id": "storage-asus-tuf-a2-usb-3-2-2x2",
-              "store_id": "mdcomputers",
-              "locked": false
-            },
-            "case": {
-              "part_id": "case-dawg-v-210-white-atx-mid-tower",
-              "store_id": "mdcomputers",
-              "locked": false
-            },
-            "cooler": {
-              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
-              "store_id": "vedant",
-              "locked": false
-            },
-            "psu": {
-              "part_id": "psu-ant-value-eco500-power-supply-eco-500",
-              "store_id": "variety",
-              "locked": false
-            }
-          },
-          "summary": {
-            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-            "gpu": "Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-            "storage": "Asus TUF Gaming A2 USB 3.2 Gen 2x2 M.2 SSD Enclosure"
-          },
-          "avg_fps": {
-            "1080p": 104.3,
-            "1440p": 75.3,
-            "4K": 44.3,
-            "active": 104.3
-          },
-          "resolution": "1080p",
-          "tier_rating": "Entry 1080p",
-          "error_count": 0,
-          "dynamic": true
-        },
-        {
-          "id": "preset-gaming-1440p",
-          "name": "1440p Sweet-Spot Gaming",
-          "description": "Balanced live-priced 1440p AAA & competitive build",
-          "use_case": "1440p_gaming",
-          "region": "UK",
-          "currency": "GBP",
-          "budget_native": 1200.0,
-          "total_price": 1134.0,
-          "parts": {
-            "cpu": {
-              "part_id": "cpu-amd-7950x",
-              "store_id": "elitehubs",
-              "locked": false
-            },
-            "gpu": {
-              "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
               "store_id": "computech",
               "locked": false
             },
@@ -944,8 +876,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -959,7 +891,75 @@
               "locked": false
             },
             "cooler": {
-              "part_id": "cooler-ant-esports-ice-360-argb-360mm-liquid-cooler",
+              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "psu": {
+              "part_id": "psu-ant-value-eco500-power-supply-eco-500",
+              "store_id": "variety",
+              "locked": false
+            }
+          },
+          "summary": {
+            "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
+            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+          },
+          "avg_fps": {
+            "1080p": 157.0,
+            "1440p": 112.7,
+            "4K": 65.3,
+            "active": 157.0
+          },
+          "resolution": "1080p",
+          "tier_rating": "Strong 1080p High-FPS",
+          "error_count": 0,
+          "dynamic": true
+        },
+        {
+          "id": "preset-gaming-1440p",
+          "name": "1440p Sweet-Spot Gaming",
+          "description": "Balanced live-priced 1440p AAA & competitive build",
+          "use_case": "1440p_gaming",
+          "region": "UK",
+          "currency": "GBP",
+          "budget_native": 1200.0,
+          "total_price": 1197.0,
+          "parts": {
+            "cpu": {
+              "part_id": "cpu-amd-7950x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "gpu": {
+              "part_id": "gpu-amd-radeon-pro-w5700-8gb-gddr6-256bit",
+              "store_id": "computech",
+              "locked": false
+            },
+            "motherboard": {
+              "part_id": "motherboard-gigabyte-h610m-h-v2-ddr5-motherboard",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "ram": {
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
+              "locked": false
+            },
+            "storage": {
+              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
+              "store_id": "vedant",
+              "locked": false
+            },
+            "case": {
+              "part_id": "case-dawg-v-210-white-atx-mid-tower",
+              "store_id": "mdcomputers",
+              "locked": false
+            },
+            "cooler": {
+              "part_id": "cooler-ant-esports-ice-c621-argb-120mm-dual-tower",
               "store_id": "vedant",
               "locked": false
             },
@@ -971,15 +971,15 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-            "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-            "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
+            "gpu": "AMD Radeon Pro W5700 8GB GDDR6 256Bit Professional Graphics Card",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
           },
           "avg_fps": {
-            "1080p": 232.3,
-            "1440p": 171.8,
-            "4K": 98.9,
-            "active": 171.8
+            "1080p": 228.1,
+            "1440p": 172.3,
+            "4K": 99.0,
+            "active": 172.3
           },
           "resolution": "1440p",
           "tier_rating": "High-End 1440p / 4K",
@@ -994,7 +994,7 @@
           "region": "UK",
           "currency": "GBP",
           "budget_native": 1500.0,
-          "total_price": 1471.0,
+          "total_price": 1467.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-9950x3d",
@@ -1002,8 +1002,8 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
-              "store_id": "computech",
+              "part_id": "gpu-colorful-geforce-rtx-5060-ti-ultra-duo",
+              "store_id": "vishal",
               "locked": false
             },
             "motherboard": {
@@ -1012,8 +1012,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -1039,18 +1039,18 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
-            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "gpu": "Colorful GeForce RTX 5060 Ti Ultra DUO OC 8GB GDDR7 Graphics Card, Black",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
           },
           "avg_fps": {
-            "1080p": 162.8,
-            "1440p": 116.7,
-            "4K": 67.7,
-            "active": 116.7
+            "1080p": 205.0,
+            "1440p": 146.7,
+            "4K": 84.9,
+            "active": 146.7
           },
           "resolution": "1440p",
-          "tier_rating": "Strong 1080p High-FPS",
+          "tier_rating": "Sweet-Spot 1440p",
           "error_count": 0,
           "dynamic": true
         },
@@ -1062,7 +1062,7 @@
           "region": "UK",
           "currency": "GBP",
           "budget_native": 2250.0,
-          "total_price": 2222.0,
+          "total_price": 2243.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-9950x3d",
@@ -1080,8 +1080,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -1090,8 +1090,8 @@
               "locked": false
             },
             "case": {
-              "part_id": "case-dawg-v-210-white-atx-mid-tower",
-              "store_id": "mdcomputers",
+              "part_id": "case-deepcool-ch780-argb-eatx-full-tower-cabinet",
+              "store_id": "elitehubs",
               "locked": false
             },
             "cooler": {
@@ -1100,7 +1100,7 @@
               "locked": false
             },
             "psu": {
-              "part_id": "psu-cooler-master-mwe-gold-v2-1050w-atx",
+              "part_id": "psu-cooler-master-v-platinum-1300w-v2-atx",
               "store_id": "ezpz",
               "locked": false
             }
@@ -1108,7 +1108,7 @@
           "summary": {
             "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
             "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
           },
           "avg_fps": {
@@ -1139,7 +1139,7 @@
           "region": "EU",
           "currency": "EUR",
           "budget_native": 850.0,
-          "total_price": 844.0,
+          "total_price": 826.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-7950x",
@@ -1147,8 +1147,8 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-gigabyte-rtx-3050-windforce-oc-v2-6gb",
-              "store_id": "vedant",
+              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
+              "store_id": "computech",
               "locked": false
             },
             "motherboard": {
@@ -1157,8 +1157,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -1184,18 +1184,18 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-            "gpu": "Gigabyte RTX 3050 Windforce OC V2 6GB Graphics Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
           },
           "avg_fps": {
-            "1080p": 104.3,
-            "1440p": 75.3,
-            "4K": 44.3,
-            "active": 104.3
+            "1080p": 157.0,
+            "1440p": 112.7,
+            "4K": 65.3,
+            "active": 157.0
           },
           "resolution": "1080p",
-          "tier_rating": "Entry 1080p",
+          "tier_rating": "Strong 1080p High-FPS",
           "error_count": 0,
           "dynamic": true
         },
@@ -1207,7 +1207,7 @@
           "region": "EU",
           "currency": "EUR",
           "budget_native": 1450.0,
-          "total_price": 1448.0,
+          "total_price": 1428.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-7950x",
@@ -1215,7 +1215,7 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-asrock-amd-radeon-rx-9070-gre-steel",
+              "part_id": "gpu-amd-radeon-pro-w5700-8gb-gddr6-256bit",
               "store_id": "computech",
               "locked": false
             },
@@ -1225,8 +1225,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -1252,15 +1252,15 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 7950X 7th Generation Processor ( 5.7 GHz / 16 Cores / 32 Threads )",
-            "gpu": "ASRock AMD Radeon RX 9070 GRE Steel Legend Dark 12GB OC",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "gpu": "AMD Radeon Pro W5700 8GB GDDR6 256Bit Professional Graphics Card",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
           },
           "avg_fps": {
-            "1080p": 232.3,
-            "1440p": 171.8,
-            "4K": 98.9,
-            "active": 171.8
+            "1080p": 228.1,
+            "1440p": 172.3,
+            "4K": 99.0,
+            "active": 172.3
           },
           "resolution": "1440p",
           "tier_rating": "High-End 1440p / 4K",
@@ -1275,7 +1275,7 @@
           "region": "EU",
           "currency": "EUR",
           "budget_native": 1800.0,
-          "total_price": 1762.0,
+          "total_price": 1749.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-9950x3d",
@@ -1283,8 +1283,8 @@
               "locked": false
             },
             "gpu": {
-              "part_id": "gpu-asrock-intel-arc-b580-challenger-12gb-oc",
-              "store_id": "computech",
+              "part_id": "gpu-colorful-geforce-rtx-5060-ti-ultra-duo",
+              "store_id": "vishal",
               "locked": false
             },
             "motherboard": {
@@ -1293,8 +1293,8 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
@@ -1320,18 +1320,18 @@
           },
           "summary": {
             "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
-            "gpu": "ASRock Intel Arc B580 Challenger 12GB OC Graphics Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
+            "gpu": "Colorful GeForce RTX 5060 Ti Ultra DUO OC 8GB GDDR7 Graphics Card, Black",
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
             "storage": "KINGSTON NV2 2TB M.2 NVME Gen4 Internal Solid State Drive ( SSD )"
           },
           "avg_fps": {
-            "1080p": 162.8,
-            "1440p": 116.7,
-            "4K": 67.7,
-            "active": 116.7
+            "1080p": 205.0,
+            "1440p": 146.7,
+            "4K": 84.9,
+            "active": 146.7
           },
           "resolution": "1440p",
-          "tier_rating": "Strong 1080p High-FPS",
+          "tier_rating": "Sweet-Spot 1440p",
           "error_count": 0,
           "dynamic": true
         },
@@ -1343,7 +1343,7 @@
           "region": "EU",
           "currency": "EUR",
           "budget_native": 2700.0,
-          "total_price": 2659.0,
+          "total_price": 2694.0,
           "parts": {
             "cpu": {
               "part_id": "cpu-amd-9950x3d",
@@ -1361,13 +1361,13 @@
               "locked": false
             },
             "ram": {
-              "part_id": "ram-adata-32gb-32gbx1-ddr5-5600mhz-memory-ad5u560032g-s",
-              "store_id": "primeabgb",
+              "part_id": "ram-corsair-dominator-platinum-rgb-64gb-32gb-x",
+              "store_id": "elitehubs",
               "locked": false
             },
             "storage": {
-              "part_id": "storage-adata-xpg-mars-980-blade-1tb-pcie",
-              "store_id": "vedant",
+              "part_id": "storage-adata-xpg-mars-980-blade-2tb-gen5",
+              "store_id": "ezpz",
               "locked": false
             },
             "case": {
@@ -1389,8 +1389,8 @@
           "summary": {
             "cpu": "AMD Ryzen 9 9950X3D2 Processor Price in India | 16 Core Gaming CPU",
             "gpu": "ASrock AMD Radeon RX 7900 XTX 24GB GDDR6 OEM Pack Fresh Unit Graphic Card",
-            "ram": "Adata 32GB (32GBx1) DDR5 5600MHz Desktop Memory AD5U560032G-S",
-            "storage": "Adata XPG Mars 980 Blade 1TB PCIe Gen5 NVMe M.2 SSD"
+            "ram": "CORSAIR Dominator Platinum RGB 64GB ( 32GB x 2 ) 6000MHz DDR5 RAM (Black) ( CL30 )",
+            "storage": "Adata XPG Mars 980 Blade 2TB Gen5 M.2 NVMe Internal SSD"
           },
           "avg_fps": {
             "1080p": 271.6,

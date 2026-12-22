@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:34:00+00:00",
+  "generated_at": "2026-12-22T04:34:47+00:00",
   "stores": [
     {
       "id": "amazon_de",
@@ -8,7 +8,7 @@
       "currency": "EUR",
       "platform": "manual",
       "base_url": "https://www.amazon.de",
-      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"VAT Inclusive\"}",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"VAT Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -16,7 +16,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 0,
-        "tax_note": "VAT Inclusive"
+        "tax_note": "VAT Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -27,7 +29,7 @@
       "currency": "EUR",
       "platform": "manual",
       "base_url": "https://www.caseking.de",
-      "config_json": "{\"shipping_fee\": 6.99, \"tax_note\": \"VAT Inclusive\"}",
+      "config_json": "{\"shipping_fee\": 6.99, \"tax_note\": \"VAT Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -35,7 +37,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 6.99,
-        "tax_note": "VAT Inclusive"
+        "tax_note": "VAT Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -46,7 +50,7 @@
       "currency": "EUR",
       "platform": "manual",
       "base_url": "https://www.mindfactory.de",
-      "config_json": "{\"shipping_fee\": 8.99, \"tax_note\": \"VAT Inclusive\"}",
+      "config_json": "{\"shipping_fee\": 8.99, \"tax_note\": \"VAT Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -54,7 +58,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 8.99,
-        "tax_note": "VAT Inclusive"
+        "tax_note": "VAT Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -65,7 +71,7 @@
       "currency": "INR",
       "platform": "manual",
       "base_url": "https://www.amazon.in",
-      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"GST Inclusive (URL Import Supported)\"}",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"GST Inclusive (URL Import Supported)\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -73,7 +79,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 0,
-        "tax_note": "GST Inclusive (URL Import Supported)"
+        "tax_note": "GST Inclusive (URL Import Supported)",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -84,9 +92,9 @@
       "currency": "INR",
       "platform": "html_jsonld",
       "base_url": "https://computechstore.in",
-      "config_json": "{\"category_urls\": [[\"https://computechstore.in/product-category/processor/\", \"cpu\"], [\"https://computechstore.in/product-category/graphics-card/\", \"gpu\"], [\"https://computechstore.in/product-category/motherboard/\", \"motherboard\"]], \"shipping_fee\": 0, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"category_urls\": [[\"https://computechstore.in/product-category/processor/\", \"cpu\"], [\"https://computechstore.in/product-category/graphics-card/\", \"gpu\"], [\"https://computechstore.in/product-category/motherboard/\", \"motherboard\"]], \"shipping_fee\": 0, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:16:21+00:00",
+      "last_sync_at": "2026-12-22T04:16:20+00:00",
       "last_status": "ok",
       "last_count": 179,
       "last_error": "",
@@ -106,9 +114,11 @@
           ]
         ],
         "shipping_fee": 0,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:16:21+00:00"
+      "last_synced": "2026-12-22T04:16:20+00:00"
     },
     {
       "id": "ezpz",
@@ -117,9 +127,9 @@
       "currency": "INR",
       "platform": "woocommerce",
       "base_url": "https://ezpzsolutions.in",
-      "config_json": "{\"max_pages\": 2, \"shipping_fee\": 299, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"max_pages\": 2, \"shipping_fee\": 299, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:17:06+00:00",
+      "last_sync_at": "2026-12-22T04:16:39+00:00",
       "last_status": "ok",
       "last_count": 179,
       "last_error": "",
@@ -127,9 +137,11 @@
         "max_pages": 2,
         "shipping_fee": 299,
         "free_shipping_above": 15000,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:17:06+00:00"
+      "last_synced": "2026-12-22T04:16:39+00:00"
     },
     {
       "id": "elitehubs",
@@ -138,11 +150,11 @@
       "currency": "INR",
       "platform": "shopify",
       "base_url": "https://elitehubs.com",
-      "config_json": "{\"collections\": {\"processor\": \"cpu\", \"graphic-card\": \"gpu\", \"motherboard\": \"motherboard\", \"ram\": \"ram\", \"ssd\": \"storage\", \"power-supply-unit\": \"psu\", \"pc-cabinet\": \"case\", \"cpu-cooler\": \"cooler\", \"monitor\": \"monitor\", \"keyboards\": \"keyboard\", \"mouse\": \"mouse\", \"headphones\": \"headset\"}, \"shipping_fee\": 0, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"collections\": {\"processor\": \"cpu\", \"graphic-card\": \"gpu\", \"motherboard\": \"motherboard\", \"ram\": \"ram\", \"ssd\": \"storage\", \"power-supply-unit\": \"psu\", \"pc-cabinet\": \"case\", \"cpu-cooler\": \"cooler\", \"monitor\": \"monitor\", \"keyboards\": \"keyboard\", \"mouse\": \"mouse\", \"headphones\": \"headset\"}, \"shipping_fee\": 0, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:34:00+00:00",
+      "last_sync_at": "2026-12-22T04:34:47+00:00",
       "last_status": "ok",
-      "last_count": 347,
+      "last_count": 298,
       "last_error": "https://elitehubs.com/collections/processor/products.json?limit=100&page=1: HTTP Error 429: Too Many Requests; https://elitehubs.com/collections/graphic-card/products.json?limit=100&page=1: HTTP Error 429: Too Many Requests",
       "config": {
         "collections": {
@@ -160,9 +172,11 @@
           "headphones": "headset"
         },
         "shipping_fee": 0,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:34:00+00:00"
+      "last_synced": "2026-12-22T04:34:47+00:00"
     },
     {
       "id": "mdcomputers",
@@ -171,11 +185,11 @@
       "currency": "INR",
       "platform": "html_jsonld",
       "base_url": "https://mdcomputers.in",
-      "config_json": "{\"category_urls\": [[\"https://mdcomputers.in/processor\", \"cpu\"], [\"https://mdcomputers.in/graphics-card\", \"gpu\"], [\"https://mdcomputers.in/motherboard\", \"motherboard\"], [\"https://mdcomputers.in/memory\", \"ram\"], [\"https://mdcomputers.in/storage\", \"storage\"], [\"https://mdcomputers.in/smps\", \"psu\"], [\"https://mdcomputers.in/cabinet\", \"case\"]], \"shipping_fee\": 200, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"category_urls\": [[\"https://mdcomputers.in/processor\", \"cpu\"], [\"https://mdcomputers.in/graphics-card\", \"gpu\"], [\"https://mdcomputers.in/motherboard\", \"motherboard\"], [\"https://mdcomputers.in/memory\", \"ram\"], [\"https://mdcomputers.in/storage\", \"storage\"], [\"https://mdcomputers.in/smps\", \"psu\"], [\"https://mdcomputers.in/cabinet\", \"case\"]], \"shipping_fee\": 200, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:16:21+00:00",
+      "last_sync_at": "2026-12-22T04:16:19+00:00",
       "last_status": "ok",
-      "last_count": 197,
+      "last_count": 198,
       "last_error": "",
       "config": {
         "category_urls": [
@@ -210,9 +224,11 @@
         ],
         "shipping_fee": 200,
         "free_shipping_above": 15000,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:16:21+00:00"
+      "last_synced": "2026-12-22T04:16:19+00:00"
     },
     {
       "id": "primeabgb",
@@ -221,9 +237,9 @@
       "currency": "INR",
       "platform": "woocommerce",
       "base_url": "https://www.primeabgb.com",
-      "config_json": "{\"max_pages\": 3, \"shipping_fee\": 350, \"free_shipping_above\": 25000, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"max_pages\": 3, \"shipping_fee\": 350, \"free_shipping_above\": 25000, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:16:23+00:00",
+      "last_sync_at": "2026-12-22T04:16:23+00:00",
       "last_status": "ok",
       "last_count": 213,
       "last_error": "",
@@ -231,9 +247,11 @@
         "max_pages": 3,
         "shipping_fee": 350,
         "free_shipping_above": 25000,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:16:23+00:00"
+      "last_synced": "2026-12-22T04:16:23+00:00"
     },
     {
       "id": "sclgaming",
@@ -242,9 +260,9 @@
       "currency": "INR",
       "platform": "woocommerce",
       "base_url": "https://sclgaming.in",
-      "config_json": "{\"max_pages\": 2, \"shipping_fee\": 250, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"max_pages\": 2, \"shipping_fee\": 250, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:16:47+00:00",
+      "last_sync_at": "2026-12-22T04:16:10+00:00",
       "last_status": "blocked_or_offline",
       "last_count": 0,
       "last_error": "HTTP Error 403: Forbidden",
@@ -252,9 +270,11 @@
         "max_pages": 2,
         "shipping_fee": 250,
         "free_shipping_above": 20000,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:16:47+00:00"
+      "last_synced": "2026-12-22T04:16:10+00:00"
     },
     {
       "id": "variety",
@@ -263,9 +283,9 @@
       "currency": "INR",
       "platform": "woocommerce",
       "base_url": "https://varietyinfotech.com",
-      "config_json": "{\"max_pages\": 3, \"shipping_fee\": 300, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"max_pages\": 3, \"shipping_fee\": 300, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:16:49+00:00",
+      "last_sync_at": "2026-12-22T04:16:39+00:00",
       "last_status": "ok",
       "last_count": 317,
       "last_error": "",
@@ -273,9 +293,11 @@
         "max_pages": 3,
         "shipping_fee": 300,
         "free_shipping_above": 20000,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:16:49+00:00"
+      "last_synced": "2026-12-22T04:16:39+00:00"
     },
     {
       "id": "vedant",
@@ -284,9 +306,9 @@
       "currency": "INR",
       "platform": "html_jsonld",
       "base_url": "https://www.vedantcomputers.com",
-      "config_json": "{\"category_urls\": [[\"https://www.vedantcomputers.com/pc-components/processor\", \"cpu\"], [\"https://www.vedantcomputers.com/pc-components/graphics-cards\", \"gpu\"], [\"https://www.vedantcomputers.com/pc-components/motherboard\", \"motherboard\"], [\"https://www.vedantcomputers.com/pc-components/memory\", \"ram\"], [\"https://www.vedantcomputers.com/pc-components/power-supply\", \"psu\"], [\"https://www.vedantcomputers.com/pc-components/cabinet\", \"case\"]], \"shipping_fee\": 199, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"category_urls\": [[\"https://www.vedantcomputers.com/pc-components/processor\", \"cpu\"], [\"https://www.vedantcomputers.com/pc-components/graphics-cards\", \"gpu\"], [\"https://www.vedantcomputers.com/pc-components/motherboard\", \"motherboard\"], [\"https://www.vedantcomputers.com/pc-components/memory\", \"ram\"], [\"https://www.vedantcomputers.com/pc-components/power-supply\", \"psu\"], [\"https://www.vedantcomputers.com/pc-components/cabinet\", \"case\"]], \"shipping_fee\": 199, \"free_shipping_above\": 20000, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:16:47+00:00",
+      "last_sync_at": "2026-12-22T04:16:36+00:00",
       "last_status": "ok",
       "last_count": 207,
       "last_error": "",
@@ -319,9 +341,11 @@
         ],
         "shipping_fee": 199,
         "free_shipping_above": 20000,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:16:47+00:00"
+      "last_synced": "2026-12-22T04:16:36+00:00"
     },
     {
       "id": "vishal",
@@ -330,9 +354,9 @@
       "currency": "INR",
       "platform": "shopify",
       "base_url": "https://vishalperipherals.com",
-      "config_json": "{\"use_all_products\": true, \"max_pages\": 3, \"shipping_fee\": 250, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\"}",
+      "config_json": "{\"use_all_products\": true, \"max_pages\": 3, \"shipping_fee\": 250, \"free_shipping_above\": 15000, \"tax_note\": \"GST Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
-      "last_sync_at": "2026-12-21T20:16:54+00:00",
+      "last_sync_at": "2026-12-22T04:16:18+00:00",
       "last_status": "ok",
       "last_count": 231,
       "last_error": "",
@@ -341,9 +365,11 @@
         "max_pages": 3,
         "shipping_fee": 250,
         "free_shipping_above": 15000,
-        "tax_note": "GST Inclusive"
+        "tax_note": "GST Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
-      "last_synced": "2026-12-21T20:16:54+00:00"
+      "last_synced": "2026-12-22T04:16:18+00:00"
     },
     {
       "id": "amazon_uk",
@@ -352,7 +378,7 @@
       "currency": "GBP",
       "platform": "manual",
       "base_url": "https://www.amazon.co.uk",
-      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"VAT Inclusive\"}",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"VAT Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -360,7 +386,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 0,
-        "tax_note": "VAT Inclusive"
+        "tax_note": "VAT Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -371,7 +399,7 @@
       "currency": "GBP",
       "platform": "manual",
       "base_url": "https://www.overclockers.co.uk",
-      "config_json": "{\"shipping_fee\": 8.99, \"tax_note\": \"VAT Inclusive\"}",
+      "config_json": "{\"shipping_fee\": 8.99, \"tax_note\": \"VAT Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -379,7 +407,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 8.99,
-        "tax_note": "VAT Inclusive"
+        "tax_note": "VAT Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -390,7 +420,7 @@
       "currency": "GBP",
       "platform": "manual",
       "base_url": "https://www.scan.co.uk",
-      "config_json": "{\"shipping_fee\": 7.99, \"tax_note\": \"VAT Inclusive\"}",
+      "config_json": "{\"shipping_fee\": 7.99, \"tax_note\": \"VAT Inclusive\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -398,7 +428,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 7.99,
-        "tax_note": "VAT Inclusive"
+        "tax_note": "VAT Inclusive",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -409,7 +441,7 @@
       "currency": "USD",
       "platform": "manual",
       "base_url": "https://www.amazon.com",
-      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\"}",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -417,7 +449,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 0,
-        "tax_note": "Pre-tax"
+        "tax_note": "Pre-tax",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -428,7 +462,7 @@
       "currency": "USD",
       "platform": "manual",
       "base_url": "https://www.bhphotovideo.com",
-      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\"}",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -436,7 +470,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 0,
-        "tax_note": "Pre-tax"
+        "tax_note": "Pre-tax",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -447,7 +483,7 @@
       "currency": "USD",
       "platform": "manual",
       "base_url": "https://www.bestbuy.com",
-      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\"}",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -455,7 +491,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 0,
-        "tax_note": "Pre-tax"
+        "tax_note": "Pre-tax",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -466,7 +504,7 @@
       "currency": "USD",
       "platform": "dataset",
       "base_url": "https://raw.githubusercontent.com/docyx/pc-part-dataset/main/data/json",
-      "config_json": "{\"per_category_limit\": 220, \"tax_note\": \"GitHub live dataset\"}",
+      "config_json": "{\"per_category_limit\": 220, \"tax_note\": \"GitHub live dataset\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -474,7 +512,9 @@
       "last_error": "",
       "config": {
         "per_category_limit": 220,
-        "tax_note": "GitHub live dataset"
+        "tax_note": "GitHub live dataset",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -485,7 +525,7 @@
       "currency": "USD",
       "platform": "manual",
       "base_url": "https://www.microcenter.com",
-      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"In-store / Pre-tax\"}",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"In-store / Pre-tax\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -493,7 +533,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 0,
-        "tax_note": "In-store / Pre-tax"
+        "tax_note": "In-store / Pre-tax",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     },
@@ -504,7 +546,7 @@
       "currency": "USD",
       "platform": "manual",
       "base_url": "https://www.newegg.com",
-      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\"}",
+      "config_json": "{\"shipping_fee\": 0, \"tax_note\": \"Pre-tax\", \"timeout\": 10.0, \"max_retries\": 1}",
       "enabled": true,
       "last_sync_at": null,
       "last_status": "ready",
@@ -512,7 +554,9 @@
       "last_error": "",
       "config": {
         "shipping_fee": 0,
-        "tax_note": "Pre-tax"
+        "tax_note": "Pre-tax",
+        "timeout": 10.0,
+        "max_retries": 1
       },
       "last_synced": null
     }
@@ -540,7 +584,7 @@
       "rate_limit_rps": 1.0,
       "class_name": "ComputechScraper",
       "module": "backend.scrapers.computech",
-      "last_synced": "2026-12-21T20:16:21+00:00",
+      "last_synced": "2026-12-22T04:16:20+00:00",
       "last_status": "ok",
       "last_count": 179,
       "last_error": ""
@@ -567,7 +611,7 @@
       "rate_limit_rps": 1.0,
       "class_name": "EzpzScraper",
       "module": "backend.scrapers.ezpz",
-      "last_synced": "2026-12-21T20:17:06+00:00",
+      "last_synced": "2026-12-22T04:16:39+00:00",
       "last_status": "ok",
       "last_count": 179,
       "last_error": ""
@@ -594,9 +638,9 @@
       "rate_limit_rps": 1.0,
       "class_name": "MDComputersScraper",
       "module": "backend.scrapers.mdcomputers",
-      "last_synced": "2026-12-21T20:16:21+00:00",
+      "last_synced": "2026-12-22T04:16:19+00:00",
       "last_status": "ok",
-      "last_count": 197,
+      "last_count": 198,
       "last_error": ""
     },
     {
@@ -621,7 +665,7 @@
       "rate_limit_rps": 1.0,
       "class_name": "PrimeABGBScraper",
       "module": "backend.scrapers.primeabgb",
-      "last_synced": "2026-12-21T20:16:23+00:00",
+      "last_synced": "2026-12-22T04:16:23+00:00",
       "last_status": "ok",
       "last_count": 213,
       "last_error": ""
@@ -648,7 +692,7 @@
       "rate_limit_rps": 1.0,
       "class_name": "VarietyInfotechScraper",
       "module": "backend.scrapers.variety",
-      "last_synced": "2026-12-21T20:16:49+00:00",
+      "last_synced": "2026-12-22T04:16:39+00:00",
       "last_status": "ok",
       "last_count": 317,
       "last_error": ""
@@ -675,11 +719,11 @@
       "rate_limit_rps": 1.0,
       "class_name": "VedantScraper",
       "module": "backend.scrapers.vedant",
-      "last_synced": "2026-12-21T20:16:47+00:00",
+      "last_synced": "2026-12-22T04:16:36+00:00",
       "last_status": "ok",
       "last_count": 207,
       "last_error": ""
     }
   ],
-  "last_synced": "2026-12-21T20:34:00+00:00"
+  "last_synced": "2026-12-22T04:34:47+00:00"
 }
