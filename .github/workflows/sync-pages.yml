@@ -1,7 +1,8 @@
-name: Sync Live Store Prices & Update GitHub Pages
+name: Sync Live Store Prices & Deploy GitHub Pages
 
 on:
   schedule:
+    # Every 6 hours UTC (4 runs/day; well within GitHub Pages 10 builds/hr limit)
     - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
@@ -12,20 +13,41 @@ on:
       - "frontend/**"
       - ".github/workflows/sync-pages.yml"
 
+# Least-privilege default; elevated only in the specific jobs that need it.
 permissions:
-  contents: write
-
-concurrency:
-  group: sync-pages
-  cancel-in-progress: true
+  contents: read
 
 jobs:
-  sync-and-export:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    concurrency:
+      group: sync-pages-build
+      cancel-in-progress: true
+    outputs:
+      needs_keepalive: ${{ steps.check_activity.outputs.needs_keepalive }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Check repository inactivity age
+        id: check_activity
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          needs_keepalive="false"
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            last_ts="$(git log -1 --format=%ct)"
+            now_ts="$(date -u +%s)"
+            age_days="$(( (now_ts - last_ts) / 86400 ))"
+            echo "Days since last commit on main: ${age_days}"
+            if [ "$age_days" -ge 45 ]; then
+              needs_keepalive="true"
+            fi
+          fi
+          echo "needs_keepalive=${needs_keepalive}" >> "$GITHUB_OUTPUT"
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -35,16 +57,62 @@ jobs:
       - name: Sync live Indian PC stores and export static snapshot
         env:
           PYTHONUTF8: "1"
-        run: python3 build.py --export-static
-
-      - name: Commit updated docs snapshot
         run: |
-          if [ -n "$(git status --porcelain docs/)" ]; then
+          python3 build.py --export-static \
+            --static-out "${RUNNER_TEMP}/rigforge-pages" \
+            --min-parts 50
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/rigforge-pages
+          retention-days: 1
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  keepalive:
+    needs: build
+    if: ${{ !cancelled() && github.event_name == 'schedule' && needs.build.outputs.needs_keepalive == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: keepalive
+      cancel-in-progress: false
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Push empty keepalive commit if inactive >= 45 days
+        run: |
+          last_ts="$(git log -1 --format=%ct)"
+          now_ts="$(date -u +%s)"
+          age_days="$(( (now_ts - last_ts) / 86400 ))"
+          if [ "$age_days" -ge 45 ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add docs/
-            git commit -m "chore(data): refresh live store snapshot"
-            git push
+            git commit --allow-empty -m "chore(ci): keep scheduled workflow active [skip ci]"
+            git push origin HEAD:main
           else
-            echo "No changes to docs/ snapshot."
+            echo "Repository active (${age_days} days since last commit); skipping keepalive."
           fi
